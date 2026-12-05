@@ -1,27 +1,27 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T18:03:52Z",
-  "postings": 2248,
-  "companies": 521,
-  "boards": 108,
-  "remote": 1738,
+  "generated_at": "2026-12-05T18:05:26Z",
+  "postings": 2289,
+  "companies": 528,
+  "boards": 109,
+  "remote": 1787,
   "sources": {
-    "company boards": 1048,
-    "Himalayas": 819,
-    "We Work Remotely": 323,
-    "Get on Board": 30,
-    "Jobicy": 28
+    "company boards": 1038,
+    "Himalayas": 839,
+    "We Work Remotely": 347,
+    "Jobicy": 34,
+    "Get on Board": 31
   },
   "roles": {
-    "software-engineer": 805,
-    "data-scientist": 142,
-    "devops-engineer": 124,
-    "product-manager": 101,
-    "security-engineer": 88,
-    "software-engineering-manager": 86,
-    "data-engineer": 75,
-    "qa-engineer": 69,
-    "tech-lead": 61,
-    "ux-designer": 58
+    "software-engineer": 823,
+    "data-scientist": 144,
+    "devops-engineer": 130,
+    "product-manager": 110,
+    "software-engineering-manager": 90,
+    "security-engineer": 89,
+    "data-engineer": 77,
+    "qa-engineer": 68,
+    "tech-lead": 66,
+    "ux-designer": 60
   }
 }
