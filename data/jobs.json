@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-05T18:05:26Z",
+ "generated_at": "2026-12-06T17:58:57Z",
  "boards": {
   "queried": 109,
   "failed": 0,
@@ -960,37 +960,40 @@
    ]
   },
   {
-   "id": "workday:accenture/wd103/AccentureCareers:ee5af276e24b10017526366aefd40000",
+   "id": "workday:accenture/wd103/AccentureCareers:cc45571f243e100210e3b896fc7f0000",
    "company": "Accenture",
-   "title": "Administrador de CloudOps SR (Azure)",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Administrador-de-CloudOps-SR--Azure-_14885941",
+   "title": "Client Data Protection Support Sr Analyst",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Client-Data-Protection-Support-Sr-Analyst_14970083",
    "ats": "workday",
    "location": "Buenos Aires",
    "location_classes": [
-    "argentina"
+    "remote-argentina"
    ],
-   "workplace": null,
-   "posted_at": "2026-11-30T00:00:00.000Z",
+   "workplace": "remote",
+   "posted_at": "2026-11-27T00:00:00.000Z",
    "salary": null,
    "roles": [],
    "seniority": "senior",
-   "years": null,
+   "years": [
+    1,
+    null
+   ],
    "provinces": [
     "CABA"
    ],
    "keywords": [
-    "azure",
-    "kubernetes",
-    "terraform",
-    "ansible",
-    "ai"
+    "ai",
+    "cybersecurity",
+    "soc",
+    "grc",
+    "english"
    ]
   },
   {
-   "id": "workday:accenture/wd103/AccentureCareers:c416f16db2a410017a73dfa850f60000",
+   "id": "workday:accenture/wd103/AccentureCareers:e3bc77b066301000dc4d43bce24b0000",
    "company": "Accenture",
-   "title": "Administradores de Linux",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Administradores-de-Linux_R00369325",
+   "title": "Corporate Strategy Manager",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Corporate-Strategy-Manager_R00360810",
    "ats": "workday",
    "location": "Buenos Aires",
    "location_classes": [
@@ -1001,33 +1004,31 @@
    "salary": null,
    "roles": [],
    "seniority": null,
-   "years": null,
+   "years": [
+    4,
+    null
+   ],
    "provinces": [
     "CABA"
    ],
    "keywords": [
-    "aws",
-    "gcp",
-    "azure",
-    "linux",
-    "kernel",
     "ai",
     "english"
    ]
   },
   {
-   "id": "workday:accenture/wd103/AccentureCareers:8789429f6bc001222e29afe800027af1",
+   "id": "workday:accenture/wd103/AccentureCareers:eeec2394a030103b1a7ffe7f8ccc0000",
    "company": "Accenture",
-   "title": "Consultores Funcionales SAP MM",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Consultores-Funcionales-SAP-MM_R00000620",
+   "title": "CRM Platform Functional Consultant (Salesforce / MS 365)",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Salesforce-Consultant_R00196113",
    "ats": "workday",
    "location": "Buenos Aires; Mendoza; Mar del Plata; Cordoba; Salta; Rosario",
    "location_classes": [
-    "argentina",
-    "other"
+    "remote-argentina",
+    "remote-global"
    ],
-   "workplace": null,
-   "posted_at": "2026-06-03T00:00:00.000Z",
+   "workplace": "remote",
+   "posted_at": "2026-09-30T00:00:00.000Z",
    "salary": null,
    "roles": [],
    "seniority": null,
@@ -1043,42 +1044,12 @@
     "SF"
    ],
    "keywords": [
-    "sap",
+    "bi",
+    "salesforce",
+    "dynamics",
     "ai",
+    "crm",
     "agile",
-    "english"
-   ]
-  },
-  {
-   "id": "workday:accenture/wd103/AccentureCareers:bfb69e3164dd01963bac7c25030260f1",
-   "company": "Accenture",
-   "title": "Consultores Funcionales SAP SD",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Consultores-Funcionales-SAP-SD_R00000703",
-   "ats": "workday",
-   "location": "Buenos Aires; Mendoza; Mar del Plata; Cordoba; Salta; Rosario",
-   "location_classes": [
-    "argentina",
-    "other"
-   ],
-   "workplace": null,
-   "posted_at": "2026-06-03T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": null,
-   "years": [
-    3,
-    null
-   ],
-   "provinces": [
-    "BA",
-    "CBA",
-    "MZA",
-    "SAL",
-    "SF"
-   ],
-   "keywords": [
-    "sap",
-    "ai",
     "english"
    ]
   },
@@ -1111,29 +1082,62 @@
    ]
   },
   {
-   "id": "workday:accenture/wd103/AccentureCareers:248d19f31bec1000b15652bacf7c0000",
+   "id": "workday:accenture/wd103/AccentureCareers:45987e4a17e51007f1c0429fbb5c0000",
    "company": "Accenture",
-   "title": "Finance Process & Operations Processor",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Finance-Process---Operations-Processor_13196733",
+   "title": "Data Protection & Information Security Compliance Specialist",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Service-Management-Analyst_R00265877",
    "ats": "workday",
    "location": "Buenos Aires",
    "location_classes": [
     "argentina"
    ],
    "workplace": null,
-   "posted_at": "2025-07-21T00:00:00.000Z",
+   "posted_at": "2026-11-17T00:00:00.000Z",
    "salary": null,
    "roles": [],
    "seniority": null,
-   "years": null,
+   "years": [
+    4,
+    null
+   ],
    "provinces": [
     "CABA"
    ],
    "keywords": [
-    "fp-a",
-    "english",
-    "spanish",
-    "portuguese"
+    "ai",
+    "cybersecurity",
+    "compliance",
+    "iso-27001",
+    "english"
+   ]
+  },
+  {
+   "id": "workday:accenture/wd103/AccentureCareers:eef344cf1daa1001ff2534713e130000",
+   "company": "Accenture",
+   "title": "Digital Core Strategy | Manager",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Digital-Core-Strategy---Manager_R00169586",
+   "ats": "workday",
+   "location": "Buenos Aires",
+   "location_classes": [
+    "argentina"
+   ],
+   "workplace": null,
+   "posted_at": "2024-11-22T00:00:00.000Z",
+   "salary": null,
+   "roles": [],
+   "seniority": null,
+   "years": [
+    10,
+    null
+   ],
+   "provinces": [
+    "CABA"
+   ],
+   "keywords": [
+    "sap",
+    "ai",
+    "logistics",
+    "english"
    ]
   },
   {
@@ -1163,41 +1167,6 @@
     "ai",
     "grc",
     "english"
-   ]
-  },
-  {
-   "id": "workday:accenture/wd103/AccentureCareers:9a9b4dbb0afd100227293aa926c60000",
-   "company": "Accenture",
-   "title": "GN Song - Sales - Salesforce",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires-Parque-Patricios/GN---SONG---C-S---Salesforce-Auto---Senior-Manager-Manager_R00288156",
-   "ats": "workday",
-   "location": "Buenos Aires, Parque Patricios; Mendoza; Mar del Plata; Cordoba; Salta, Punto Corp; Rosario",
-   "location_classes": [
-    "argentina",
-    "other"
-   ],
-   "workplace": null,
-   "posted_at": "2026-11-12T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": null,
-   "years": [
-    10,
-    null
-   ],
-   "provinces": [
-    "BA",
-    "CBA",
-    "MZA",
-    "SAL",
-    "SF"
-   ],
-   "keywords": [
-    "sap",
-    "salesforce",
-    "dynamics",
-    "ai",
-    "crm"
    ]
   },
   {
@@ -1267,6 +1236,34 @@
    ]
   },
   {
+   "id": "workday:accenture/wd103/AccentureCareers:a1cc10d87fcf10013b98dc2c28270000",
+   "company": "Accenture",
+   "title": "Impulsá Tu Carrera en Tecnología: Programa Sin Barreras para Profesionales con Discapacidad",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Impuls-Tu-Carrera-en-Tecnologa--Programa-Sin-Barreras-para-Profesionales-con-Discapacidad_R00335419",
+   "ats": "workday",
+   "location": "Buenos Aires",
+   "location_classes": [
+    "argentina"
+   ],
+   "workplace": null,
+   "posted_at": "2026-06-09T00:00:00.000Z",
+   "salary": null,
+   "roles": [],
+   "seniority": null,
+   "years": null,
+   "provinces": [
+    "CABA"
+   ],
+   "keywords": [
+    "java",
+    "sql",
+    "sap",
+    "salesforce",
+    "ai",
+    "english"
+   ]
+  },
+  {
    "id": "workday:accenture/wd103/AccentureCareers:1551cb24d05410022d6dcf8a6f250000",
    "company": "Accenture",
    "title": "Process Excellence Manager/Consultant",
@@ -1306,34 +1303,104 @@
    ]
   },
   {
-   "id": "workday:accenture/wd103/AccentureCareers:6c3d5430af8610018543e6b476a40000",
+   "id": "workday:accenture/wd103/AccentureCareers:89a0d3efed4a1002253c88f385db0000",
    "company": "Accenture",
-   "title": "Security Delivery Practitioner (Information Security Monitoring)",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Security-Analyst_14848202",
+   "title": "Sales Reinvention Agentic Commerce Consultant",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Cordoba/Sales-Reinvention-Agentic-Commerce-Consultant_R00322424",
+   "ats": "workday",
+   "location": "Cordoba; Buenos Aires; Salta; Rosario",
+   "location_classes": [
+    "other",
+    "argentina"
+   ],
+   "workplace": null,
+   "posted_at": "2026-03-27T00:00:00.000Z",
+   "salary": null,
+   "roles": [],
+   "seniority": null,
+   "years": [
+    3,
+    null
+   ],
+   "provinces": [
+    "CBA",
+    "SAL",
+    "CABA",
+    "SF"
+   ],
+   "keywords": [
+    "salesforce",
+    "ai",
+    "llm",
+    "ai-agents",
+    "ecommerce",
+    "crm",
+    "seo",
+    "agile"
+   ]
+  },
+  {
+   "id": "workday:accenture/wd103/AccentureCareers:1e1418f955c61000c71ef333deb40000",
+   "company": "Accenture",
+   "title": "Sales Reinvention Agentic Commerce Manager",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Cordoba-Torre-Capitalinas/Sales-Reinvention-Agentic-Commerce-Manager_R00322641",
+   "ats": "workday",
+   "location": "Cordoba, Torre Capitalinas; Buenos Aires; Salta; Mendoza, Chacras Park",
+   "location_classes": [
+    "other",
+    "argentina"
+   ],
+   "workplace": null,
+   "posted_at": "2026-03-30T00:00:00.000Z",
+   "salary": null,
+   "roles": [],
+   "seniority": null,
+   "years": [
+    6,
+    null
+   ],
+   "provinces": [
+    "CBA",
+    "MZA",
+    "SAL",
+    "CABA"
+   ],
+   "keywords": [
+    "salesforce",
+    "ai",
+    "llm",
+    "ai-agents",
+    "ecommerce",
+    "crm",
+    "seo",
+    "agile"
+   ]
+  },
+  {
+   "id": "workday:accenture/wd103/AccentureCareers:f5ddb69097051001840596ff4a440000",
+   "company": "Accenture",
+   "title": "SAP Basis Administrator",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Administrador-Sap-Basis_R00106093-1",
    "ats": "workday",
    "location": "Buenos Aires",
    "location_classes": [
     "argentina"
    ],
    "workplace": null,
-   "posted_at": "2026-11-26T00:00:00.000Z",
+   "posted_at": "2026-10-01T00:00:00.000Z",
    "salary": null,
    "roles": [],
    "seniority": null,
-   "years": [
-    2,
-    null
-   ],
+   "years": null,
    "provinces": [
     "CABA"
    ],
    "keywords": [
-    "observability",
-    "networking",
+    "aws",
+    "gcp",
+    "azure",
+    "sap",
     "ai",
-    "cybersecurity",
-    "soc",
-    "iso-27001",
     "english"
    ]
   },
@@ -1363,6 +1430,76 @@
     "sql",
     "bi",
     "ai",
+    "logistics",
+    "english"
+   ]
+  },
+  {
+   "id": "workday:accenture/wd103/AccentureCareers:2c17a57d06791001803516f68f2c0000",
+   "company": "Accenture",
+   "title": "Strategy & Consulting | AI Engineer - Autonomous Supply Chain",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Consulting---Digital-Strategy--Data-Analyst---Supply-Chain_R00234589",
+   "ats": "workday",
+   "location": "Buenos Aires",
+   "location_classes": [
+    "argentina"
+   ],
+   "workplace": null,
+   "posted_at": "2026-07-06T00:00:00.000Z",
+   "salary": null,
+   "roles": [
+    "data-scientist"
+   ],
+   "seniority": null,
+   "years": null,
+   "provinces": [
+    "CABA"
+   ],
+   "keywords": [
+    "python",
+    "sql",
+    "fastapi",
+    "aws",
+    "azure",
+    "docker",
+    "ci-cd",
+    "kernel",
+    "ai",
+    "llm",
+    "ai-agents",
+    "logistics",
+    "english"
+   ]
+  },
+  {
+   "id": "workday:accenture/wd103/AccentureCareers:7b3033e2bd161000ea5fcea2b7350000",
+   "company": "Accenture",
+   "title": "Strategy & Consulting | Data & AI Engineer",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Strategy---Consulting---Management-Consultant-Analyst---Enablon_R00335098",
+   "ats": "workday",
+   "location": "Buenos Aires",
+   "location_classes": [
+    "argentina"
+   ],
+   "workplace": null,
+   "posted_at": "2026-09-24T00:00:00.000Z",
+   "salary": null,
+   "roles": [
+    "data-scientist"
+   ],
+   "seniority": null,
+   "years": null,
+   "provinces": [
+    "CABA"
+   ],
+   "keywords": [
+    "python",
+    "sql",
+    "aws",
+    "gcp",
+    "azure",
+    "ai",
+    "llm",
     "logistics",
     "english"
    ]
@@ -1443,28 +1580,34 @@
    ]
   },
   {
-   "id": "workday:accenture/wd103/AccentureCareers:96106167971310020f6ce06877350000",
+   "id": "workday:accenture/wd103/AccentureCareers:1220811756d8100221fb2adbcc380000",
    "company": "Accenture",
-   "title": "Strategy & Consulting | Management Consulting Manager - Energy (Oil & Gas)",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Strategy---Consulting---Management-Consulting-Manager---Energy--Oil---Gas-_R00375459",
+   "title": "Strategy & Consulting | Patient Services Management Consulting Analyst/Consultant - Life Sciences",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Strategy---Consulting---Patient-Services-Management-Consulting-Analyst-Consultant---Life-Sciences_R00372229",
    "ats": "workday",
    "location": "Buenos Aires",
    "location_classes": [
     "argentina"
    ],
    "workplace": null,
-   "posted_at": "2026-11-27T00:00:00.000Z",
+   "posted_at": "2026-11-13T00:00:00.000Z",
    "salary": null,
    "roles": [],
    "seniority": null,
-   "years": null,
+   "years": [
+    1,
+    3
+   ],
    "provinces": [
     "CABA"
    ],
    "keywords": [
+    "salesforce",
     "ai",
-    "energy",
-    "sustainability",
+    "llm",
+    "ai-agents",
+    "biotech",
+    "crm",
     "agile",
     "english"
    ]
@@ -1509,72 +1652,119 @@
    ]
   },
   {
-   "id": "workday:accenture/wd103/AccentureCareers:22f4c16128371001408207008c860000",
+   "id": "workday:accenture/wd103/AccentureCareers:5e3942106b301000b4c0e128f7ea0000",
    "company": "Accenture",
-   "title": "Strategy & Consulting | Process Excellence Consultants & Managers - Industries",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Strategy---Consulting---Process-Excellence-Consultants---Managers---Industries_R00374745",
+   "title": "Strategy & Consulting | Sourcing & Procurement Manager",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Senior-Manager---Sourcing---Procurement_R00163630",
    "ats": "workday",
-   "location": "Buenos Aires; Rosario; Cordoba, Torre Capitalinas; Mendoza; Cordoba; Salta, Punto Corp; Salta; Rosario, Torre Nordlink; Mendoza, Chacras Park",
+   "location": "Buenos Aires",
    "location_classes": [
-    "argentina",
-    "other"
+    "argentina"
    ],
    "workplace": null,
-   "posted_at": "2026-11-24T00:00:00.000Z",
+   "posted_at": "2026-01-30T00:00:00.000Z",
    "salary": null,
    "roles": [],
    "seniority": null,
    "years": [
-    8,
+    10,
     null
    ],
    "provinces": [
-    "CBA",
-    "MZA",
-    "SAL",
-    "CABA",
-    "SF"
+    "CABA"
    ],
    "keywords": [
     "bi",
+    "excel",
     "ai",
-    "llm",
-    "ai-agents",
-    "fintech",
-    "biotech",
-    "energy",
-    "automotive",
+    "sustainability",
+    "product-analytics"
+   ]
+  },
+  {
+   "id": "workday:accenture/wd103/AccentureCareers:7bad972ea9ab1001ce8e3126583e0000",
+   "company": "Accenture",
+   "title": "Strategy & Consulting | Spend Optimization Analyst - Sourcing & Procurement",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires-Parque-Patricios/Sourcing---Procurement---Spend-Transformation-Analyst_R00291874",
+   "ats": "workday",
+   "location": "Buenos Aires, Parque Patricios",
+   "location_classes": [
+    "argentina"
+   ],
+   "workplace": null,
+   "posted_at": "2026-10-01T00:00:00.000Z",
+   "salary": null,
+   "roles": [],
+   "seniority": null,
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [
+    "CABA"
+   ],
+   "keywords": [
+    "bi",
+    "excel",
+    "ai",
+    "product-analytics"
+   ]
+  },
+  {
+   "id": "workday:accenture/wd103/AccentureCareers:f5ebc26ce3981001362bb45488d10000",
+   "company": "Accenture",
+   "title": "Strategy & Consulting | Talent & Workforce Consultant",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Strategy---Consulting---Talent---Workforce-Consultant_R00376641",
+   "ats": "workday",
+   "location": "Buenos Aires",
+   "location_classes": [
+    "argentina"
+   ],
+   "workplace": null,
+   "posted_at": "2026-12-01T00:00:00.000Z",
+   "salary": null,
+   "roles": [],
+   "seniority": null,
+   "years": [
+    4,
+    null
+   ],
+   "provinces": [
+    "CABA"
+   ],
+   "keywords": [
+    "ai",
+    "agile",
     "english"
    ]
   },
   {
-   "id": "workday:accenture/wd103/AccentureCareers:27308cc8642a10013fedf011da940000",
+   "id": "workday:accenture/wd103/AccentureCareers:873bdcd226b010013721ed3dd0710000",
    "company": "Accenture",
-   "title": "Strategy & Consulting | SAP Workstream Lead",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Strategy---Consulting---SAP-Workstream-Lead_R00362085",
+   "title": "Strategy & Consulting | Talent & Workforce Manager",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Buenos-Aires/Strategy---Consulting---Talent---Workforce-Manager_R00376649",
    "ats": "workday",
-   "location": "Buenos Aires; Cordoba; Salta; Rosario; Mendoza, Chacras Park",
+   "location": "Buenos Aires",
    "location_classes": [
-    "argentina",
-    "other"
+    "argentina"
    ],
    "workplace": null,
-   "posted_at": "2026-10-06T00:00:00.000Z",
+   "posted_at": "2026-12-01T00:00:00.000Z",
    "salary": null,
    "roles": [],
-   "seniority": "lead",
-   "years": null,
+   "seniority": null,
+   "years": [
+    7,
+    null
+   ],
    "provinces": [
-    "CBA",
-    "MZA",
-    "SAL",
-    "CABA",
-    "SF"
+    "CABA"
    ],
    "keywords": [
-    "sap",
     "ai",
-    "logistics",
+    "llm",
+    "ai-agents",
+    "agile",
     "english"
    ]
   },
@@ -3866,49 +4056,6 @@
    ]
   },
   {
-   "id": "getonboard:feed:qa-junior-english-required-alluxi-remote-a02e",
-   "company": "Alluxi",
-   "title": "QA Engineer – Automatización (Inglés Requerido)",
-   "url": "https://www.getonbrd.com/jobs/qa-junior-english-required-alluxi-remote-a02e",
-   "ats": "getonboard",
-   "via": "Get on Board",
-   "location": "Remote",
-   "location_classes": [
-    "remote-global"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-11-06T17:23:03Z",
-   "salary": {
-    "min": 1000,
-    "max": 1600,
-    "currency": "USD",
-    "period": "month"
-   },
-   "roles": [
-    "qa-engineer"
-   ],
-   "seniority": null,
-   "years": [
-    2,
-    null
-   ],
-   "provinces": [],
-   "keywords": [
-    "python",
-    "javascript",
-    "typescript",
-    "csharp",
-    "dotnet",
-    "sql",
-    "azure",
-    "ci-cd",
-    "devops",
-    "test-automation",
-    "agile",
-    "english"
-   ]
-  },
-  {
    "id": "himalayas:feed:alpaca/jobs/ai-security-engineer",
    "company": "Alpaca",
    "title": "AI Security Engineer",
@@ -4946,6 +5093,71 @@
    ]
   },
   {
+   "id": "jobicy:feed:167617",
+   "company": "Amplemarket",
+   "title": "Senior Backend Software Engineer",
+   "url": "https://jobicy.com/jobs/167617-senior-backend-software-engineer-2",
+   "ats": "jobicy",
+   "via": "Jobicy",
+   "location": "Remote (EMEA, LATAM, Canada, USA)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T04:08:02Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": "senior",
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "ruby",
+    "rails",
+    "react",
+    "postgresql",
+    "redis",
+    "elasticsearch",
+    "ai",
+    "nlp",
+    "payments"
+   ]
+  },
+  {
+   "id": "jobicy:feed:167626",
+   "company": "Amplemarket",
+   "title": "Tech Lead",
+   "url": "https://jobicy.com/jobs/167626-tech-lead-4",
+   "ats": "jobicy",
+   "via": "Jobicy",
+   "location": "Remote (EMEA, LATAM, Canada, USA)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T04:09:17Z",
+   "salary": null,
+   "roles": [
+    "tech-lead"
+   ],
+   "seniority": "lead",
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "ruby",
+    "rails",
+    "react",
+    "postgresql",
+    "redis",
+    "elasticsearch",
+    "ai",
+    "llm",
+    "nlp",
+    "payments"
+   ]
+  },
+  {
    "id": "weworkremotely:feed:anthropic-corporate-network-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "company": "Anthropic",
    "title": "Corporate Network Engineer",
@@ -5231,6 +5443,102 @@
     "fintech",
     "logistics",
     "saas"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:anthropic-product-manager-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "company": "Anthropic",
+   "title": "Product Manager, Public Sector",
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-product-manager-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:33:54Z",
+   "salary": null,
+   "roles": [
+    "product-manager"
+   ],
+   "seniority": null,
+   "years": [
+    7,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "ai",
+    "llm",
+    "fintech",
+    "logistics",
+    "govtech"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:anthropic-research-engineer-scientist-pre-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "company": "Anthropic",
+   "title": "Research Engineer / Scientist, Pre-training",
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-research-engineer-scientist-pre-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T06:04:09Z",
+   "salary": null,
+   "roles": [
+    "data-scientist"
+   ],
+   "seniority": null,
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "python",
+    "kubernetes",
+    "devops",
+    "gpu",
+    "etl",
+    "ai",
+    "machine-learning",
+    "deep-learning",
+    "pytorch",
+    "llm",
+    "fintech",
+    "logistics"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:anthropic-research-engineer-machine-learning-rl-velocity?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "company": "Anthropic",
+   "title": "Research Engineer, Machine Learning (RL Velocity)",
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-research-engineer-machine-learning-rl-velocity?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T06:04:09Z",
+   "salary": null,
+   "roles": [
+    "data-scientist"
+   ],
+   "seniority": null,
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "distributed-systems",
+    "ai",
+    "machine-learning",
+    "pytorch",
+    "llm",
+    "fintech",
+    "logistics"
    ]
   },
   {
@@ -5693,13 +6001,8 @@
     "remote-global"
    ],
    "workplace": "remote",
-   "posted_at": "2026-12-02T16:44:31Z",
-   "salary": {
-    "min": 120000,
-    "max": 350000,
-    "currency": "NPR",
-    "period": "year"
-   },
+   "posted_at": "2026-12-05T20:17:04Z",
+   "salary": null,
    "roles": [
     "data-scientist"
    ],
@@ -6287,7 +6590,7 @@
    "url": "https://www.getonbrd.com/jobs/technical-lead-cloud-arkho-santiago",
    "ats": "getonboard",
    "via": "Get on Board",
-   "location": "Remote (Colombia, Peru, Chile, Ecuador, Bolivia, Paraguay, Argentina)",
+   "location": "Remote (Colombia, Perú, Chile, Ecuador, Bolivia, Paraguay, Argentina)",
    "location_classes": [
     "remote-latam"
    ],
@@ -7292,6 +7595,46 @@
    ]
   },
   {
+   "id": "himalayas:feed:baufest/jobs/senior-net-developer",
+   "company": "Baufest",
+   "title": "Senior .Net Developer",
+   "url": "https://himalayas.app/companies/baufest/jobs/senior-net-developer?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (Argentina)",
+   "location_classes": [
+    "remote-argentina"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T12:27:14Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": "senior",
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "csharp",
+    "dotnet",
+    "sql",
+    "grpc",
+    "kafka",
+    "event-driven",
+    "kubernetes",
+    "mongodb",
+    "ai",
+    "llm",
+    "cybersecurity",
+    "iso-27001",
+    "energy",
+    "english"
+   ]
+  },
+  {
    "id": "eightfold:bcg.eightfold.ai/bcg.com:790318468722",
    "company": "BCG",
    "title": "Associate, Argentina 2027",
@@ -8086,38 +8429,6 @@
     "soc",
     "soc2",
     "saas"
-   ]
-  },
-  {
-   "id": "jobicy:feed:151874",
-   "company": "Binance",
-   "title": "Compliance EDD & High Risk Client Team Lead",
-   "url": "https://jobicy.com/jobs/151874-compliance-edd-high-risk-client-team-lead",
-   "ats": "jobicy",
-   "via": "Jobicy",
-   "location": "Remote (LATAM)",
-   "location_classes": [
-    "remote-latam"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-11-29T03:01:23Z",
-   "salary": null,
-   "roles": [
-    "tech-lead"
-   ],
-   "seniority": "lead",
-   "years": [
-    5,
-    null
-   ],
-   "provinces": [],
-   "keywords": [
-    "compliance",
-    "fintech",
-    "payments",
-    "crypto",
-    "ecommerce",
-    "english"
    ]
   },
   {
@@ -9302,18 +9613,18 @@
    ]
   },
   {
-   "id": "himalayas:feed:bluelight-consulting/jobs/senior-laravel-developer-react-remote-latin-america",
+   "id": "himalayas:feed:bluelight-consulting/jobs/senior-laravel-developer-react-remote-latin-america-3819314682",
    "company": "Bluelight Consulting",
    "title": "Senior Laravel Developer + React - Remote, Latin America",
-   "url": "https://himalayas.app/companies/bluelight-consulting/jobs/senior-laravel-developer-react-remote-latin-america?utm_source=api",
+   "url": "https://himalayas.app/companies/bluelight-consulting/jobs/senior-laravel-developer-react-remote-latin-america-3819314682?utm_source=api",
    "ats": "himalayas",
    "via": "Himalayas",
-   "location": "Remote (45 countries incl. Argentina)",
+   "location": "Remote (56 countries incl. Argentina)",
    "location_classes": [
     "remote-latam"
    ],
    "workplace": "remote",
-   "posted_at": "2026-11-21T11:38:25Z",
+   "posted_at": "2026-12-05T22:52:46Z",
    "salary": null,
    "roles": [
     "software-engineer"
@@ -9378,7 +9689,7 @@
    "url": "https://www.getonbrd.com/jobs/full-stack-developer-blueworks-crm-remote",
    "ats": "getonboard",
    "via": "Get on Board",
-   "location": "Remote (Brazil, Chile, El Salvador, Argentina, Peru)",
+   "location": "Remote (Brasil, Chile, El Salvador, Argentina, Perú)",
    "location_classes": [
     "remote-latam"
    ],
@@ -9508,6 +9819,31 @@
     "ecommerce",
     "saas",
     "english"
+   ]
+  },
+  {
+   "id": "workday:brambles/wd5/Brambles_Careers:14b515d769501001fbf85be4118c0000",
+   "company": "Brambles",
+   "title": "Business Development Executive (Hunter), Commercial, Buenos Aires Argentina",
+   "url": "https://brambles.wd5.myworkdayjobs.com/Brambles_Careers/job/Vicente-Lopez-Buenos-Aires-Argentina/Analyst--Customer-Service_JR25334",
+   "ats": "workday",
+   "location": "Vicente Lopez, Buenos Aires, Argentina",
+   "location_classes": [
+    "remote-argentina"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-11-04T00:00:00.000Z",
+   "salary": null,
+   "roles": [],
+   "seniority": null,
+   "years": null,
+   "provinces": [
+    "BA"
+   ],
+   "keywords": [
+    "docker",
+    "logistics",
+    "crm"
    ]
   },
   {
@@ -15989,46 +16325,6 @@
    ]
   },
   {
-   "id": "himalayas:feed:cashea/jobs/staff-software-engineer",
-   "company": "Cashea",
-   "title": "Staff Software Engineer",
-   "url": "https://himalayas.app/companies/cashea/jobs/staff-software-engineer?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (Argentina, Colombia, Mexico, Peru, Uruguay, Venezuela)",
-   "location_classes": [
-    "remote-latam"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-12-02T16:52:59Z",
-   "salary": null,
-   "roles": [
-    "software-engineer"
-   ],
-   "seniority": "staff",
-   "years": null,
-   "provinces": [],
-   "keywords": [
-    "typescript",
-    "golang",
-    "rust",
-    "nodejs",
-    "nestjs",
-    "grpc",
-    "kafka",
-    "rabbitmq",
-    "event-driven",
-    "distributed-systems",
-    "low-latency",
-    "observability",
-    "postgresql",
-    "redis",
-    "compliance",
-    "english",
-    "spanish"
-   ]
-  },
-  {
    "id": "himalayas:feed:cashea/jobs/technical-lead",
    "company": "Cashea",
    "title": "Technical Lead",
@@ -16579,36 +16875,6 @@
     "ai",
     "crm",
     "english"
-   ]
-  },
-  {
-   "id": "jobicy:feed:165411",
-   "company": "Clipboard",
-   "title": "Technical Systems Developer",
-   "url": "https://jobicy.com/jobs/165411-technical-systems-developer",
-   "ats": "jobicy",
-   "via": "Jobicy",
-   "location": "Remote (LATAM)",
-   "location_classes": [
-    "remote-latam"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-12-02T11:10:20Z",
-   "salary": null,
-   "roles": [
-    "software-engineer"
-   ],
-   "seniority": null,
-   "years": null,
-   "provinces": [],
-   "keywords": [
-    "python",
-    "typescript",
-    "react",
-    "aws",
-    "observability",
-    "ai",
-    "ecommerce"
    ]
   },
   {
@@ -18982,6 +19248,136 @@
    ]
   },
   {
+   "id": "weworkremotely:feed:coinbase-product-manager-ii-defi-borrow?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "company": "Coinbase",
+   "title": "Product Manager II, DeFi Borrow",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-defi-borrow?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:32:36Z",
+   "salary": null,
+   "roles": [
+    "product-manager"
+   ],
+   "seniority": "mid",
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "observability",
+    "ai",
+    "llm",
+    "ai-agents",
+    "fintech",
+    "crypto"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:coinbase-product-manager-ii-fp-a?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "company": "Coinbase",
+   "title": "Product Manager II, FP&A",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-fp-a?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:32:53Z",
+   "salary": null,
+   "roles": [
+    "product-manager"
+   ],
+   "seniority": "mid",
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "ai",
+    "llm",
+    "ai-agents",
+    "workflow-automation",
+    "crypto",
+    "fp-a"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:coinbase-product-manager-ii-growth-notifications?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "company": "Coinbase",
+   "title": "Product Manager II, Growth - Notifications",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-growth-notifications?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T06:04:40Z",
+   "salary": null,
+   "roles": [
+    "product-manager"
+   ],
+   "seniority": "mid",
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "sql",
+    "ai",
+    "machine-learning",
+    "llm",
+    "ai-agents",
+    "recommender-systems",
+    "statistics",
+    "crypto"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:coinbase-product-manager-ii-payment-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "company": "Coinbase",
+   "title": "Product Manager II, Payment Experiences",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-payment-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T06:04:53Z",
+   "salary": null,
+   "roles": [
+    "product-manager"
+   ],
+   "seniority": "mid",
+   "years": [
+    6,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "ai",
+    "ai-agents",
+    "fintech",
+    "payments",
+    "crypto",
+    "ecommerce"
+   ]
+  },
+  {
    "id": "himalayas:feed:coinspaid/jobs/qa-principal",
    "company": "CoinsPaid",
    "title": "QA Principal",
@@ -20265,44 +20661,6 @@
    ]
   },
   {
-   "id": "himalayas:feed:dacodes/jobs/data-engineer-bi-developer-power-bi-latam-english-required",
-   "company": "DaCodes",
-   "title": "Data Engineer / BI Developer (Power BI) - LATAM-English Required",
-   "url": "https://himalayas.app/companies/dacodes/jobs/data-engineer-bi-developer-power-bi-latam-english-required?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (45 countries incl. Argentina)",
-   "location_classes": [
-    "remote-latam"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-12-04T03:46:08Z",
-   "salary": null,
-   "roles": [
-    "data-engineer"
-   ],
-   "seniority": null,
-   "years": [
-    3,
-    null
-   ],
-   "provinces": [],
-   "keywords": [
-    "sql",
-    "html-css",
-    "gcp",
-    "embedded",
-    "snowflake",
-    "airflow",
-    "dbt",
-    "data-warehouse",
-    "bi",
-    "ecommerce",
-    "english",
-    "spanish"
-   ]
-  },
-  {
    "id": "himalayas:feed:dacodes/jobs/informatica-idmc-architect-tech-lead-iics-latam-only",
    "company": "DaCodes",
    "title": "Informatica IDMC Architect / Tech Lead (IICS) -LATAM Only",
@@ -20487,41 +20845,6 @@
     "elasticsearch",
     "ai",
     "agile",
-    "english"
-   ]
-  },
-  {
-   "id": "himalayas:feed:darwoft/jobs/1040-ai-engineer-agentic-systems-llms-senior-latam",
-   "company": "Darwoft",
-   "title": "1040 - AI Engineer (Agentic Systems / LLMs) · Senior · LATAM",
-   "url": "https://himalayas.app/companies/darwoft/jobs/1040-ai-engineer-agentic-systems-llms-senior-latam?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (Argentina)",
-   "location_classes": [
-    "remote-argentina"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-11-05T19:28:34Z",
-   "salary": null,
-   "roles": [
-    "data-scientist"
-   ],
-   "seniority": "senior",
-   "years": [
-    5,
-    null
-   ],
-   "provinces": [],
-   "keywords": [
-    "python",
-    "ci-cd",
-    "ai",
-    "machine-learning",
-    "llm",
-    "ai-agents",
-    "conversational-ai",
-    "fintech",
     "english"
    ]
   },
@@ -21200,6 +21523,88 @@
     "machine-learning",
     "mlops",
     "english"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:databricks-sr-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "company": "Databricks",
+   "title": "Sr. Forward Deployed Engineer",
+   "url": "https://weworkremotely.com/remote-jobs/databricks-sr-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:33:07Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": "senior",
+   "years": [
+    6,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "python",
+    "scala",
+    "javascript",
+    "typescript",
+    "aws",
+    "gcp",
+    "azure",
+    "ci-cd",
+    "databricks",
+    "spark",
+    "etl",
+    "data-warehouse",
+    "ai",
+    "machine-learning",
+    "mlops"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:databricks-sr-forward-deployed-engineer-fde-digital-native-business?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "company": "Databricks",
+   "title": "Sr. Forward Deployed Engineer (FDE) - Digital Native Business",
+   "url": "https://weworkremotely.com/remote-jobs/databricks-sr-forward-deployed-engineer-fde-digital-native-business?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:33:07Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": "senior",
+   "years": [
+    6,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "python",
+    "scala",
+    "javascript",
+    "typescript",
+    "aws",
+    "gcp",
+    "azure",
+    "ci-cd",
+    "databricks",
+    "spark",
+    "etl",
+    "data-warehouse",
+    "ai",
+    "machine-learning",
+    "mlops"
    ]
   },
   {
@@ -22858,48 +23263,32 @@
    ]
   },
   {
-   "id": "workday:dentsuaegis/wd3/DAN_GLOBAL:8433ec87a35a100106fd8234c5c20000",
+   "id": "workday:dentsuaegis/wd3/DAN_GLOBAL:2fc90d2237c810015ac18d282c590000",
    "company": "Dentsu Group",
-   "title": "Jr. People Services Advisor - Sumate a nuestra base de candidatos! (recurrente)",
-   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Buenos-Aires/Jr-People-Services-Advisor---Sumate-a-nuestra-base-de-candidatos---recurrente-_R1119448",
+   "title": "Sr Associate, Paid Social",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Buenos-Aires/Sr-Associate--Paid-Social_R1137128",
    "ats": "workday",
    "location": "Buenos Aires",
    "location_classes": [
     "argentina"
    ],
    "workplace": null,
-   "posted_at": "2026-03-31T00:00:00.000Z",
+   "posted_at": "2026-11-11T00:00:00.000Z",
    "salary": null,
    "roles": [],
-   "seniority": "junior",
-   "years": null,
+   "seniority": "senior",
+   "years": [
+    1,
+    2
+   ],
    "provinces": [
     "CABA"
    ],
    "keywords": [
-    "english"
+    "bi",
+    "excel",
+    "seo"
    ]
-  },
-  {
-   "id": "workday:dentsuaegis/wd3/DAN_GLOBAL:08fc323a397d10010f621c24ccaf0000",
-   "company": "Dentsu Group",
-   "title": "Planner Sr",
-   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Buenos-Aires/Planner-Sr_R1133519",
-   "ats": "workday",
-   "location": "Buenos Aires",
-   "location_classes": [
-    "argentina"
-   ],
-   "workplace": null,
-   "posted_at": "2026-10-20T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": "senior",
-   "years": null,
-   "provinces": [
-    "CABA"
-   ],
-   "keywords": []
   },
   {
    "id": "weworkremotely:feed:descript-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -25442,6 +25831,113 @@
    ]
   },
   {
+   "id": "himalayas:feed:ecosistemas/jobs/analista-qa-hibrido-ssr",
+   "company": "Ecosistemas",
+   "title": "Analista QA Híbrido Ssr",
+   "url": "https://himalayas.app/companies/ecosistemas/jobs/analista-qa-hibrido-ssr?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (Argentina)",
+   "location_classes": [
+    "remote-argentina"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T09:05:28Z",
+   "salary": null,
+   "roles": [
+    "qa-engineer"
+   ],
+   "seniority": "mid",
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "python",
+    "java",
+    "javascript",
+    "sql",
+    "azure",
+    "ci-cd",
+    "devops",
+    "test-automation",
+    "ai",
+    "agile",
+    "english"
+   ]
+  },
+  {
+   "id": "himalayas:feed:ecosistemas/jobs/devops-engineer-senior-bilingue-ingles-cliente-usa-remoto",
+   "company": "Ecosistemas",
+   "title": "DevOps Engineer Senior – Bilingüe Inglés (Cliente USA) - Remoto",
+   "url": "https://himalayas.app/companies/ecosistemas/jobs/devops-engineer-senior-bilingue-ingles-cliente-usa-remoto?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (Argentina)",
+   "location_classes": [
+    "remote-argentina"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T20:37:20Z",
+   "salary": null,
+   "roles": [
+    "devops-engineer"
+   ],
+   "seniority": "senior",
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "python",
+    "bash",
+    "aws",
+    "gcp",
+    "kubernetes",
+    "docker",
+    "terraform",
+    "ci-cd",
+    "observability",
+    "devops",
+    "soc",
+    "english"
+   ]
+  },
+  {
+   "id": "himalayas:feed:ecosistemas/jobs/qa-hibrido-manual-automation-ssr-sr",
+   "company": "Ecosistemas",
+   "title": "QA Hibrido (Manual/Automation) SSR/SR",
+   "url": "https://himalayas.app/companies/ecosistemas/jobs/qa-hibrido-manual-automation-ssr-sr?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (Argentina)",
+   "location_classes": [
+    "remote-argentina"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T22:15:01Z",
+   "salary": null,
+   "roles": [
+    "qa-engineer"
+   ],
+   "seniority": "senior",
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "python",
+    "java",
+    "javascript",
+    "sql",
+    "ios",
+    "android",
+    "azure",
+    "ci-cd",
+    "devops",
+    "test-automation",
+    "ai",
+    "agile"
+   ]
+  },
+  {
    "id": "greenhouse:elastic:8400853",
    "company": "Elastic",
    "title": "Field Marketing Coordinator",
@@ -26487,6 +26983,43 @@
    ]
   },
   {
+   "id": "himalayas:feed:entrepreneur-cooperative/jobs/shopify-ux-designer-customizer-specialist-1108824708",
+   "company": "Entrepreneur Cooperative",
+   "title": "Shopify UX Designer – Customizer Specialist",
+   "url": "https://himalayas.app/companies/entrepreneur-cooperative/jobs/shopify-ux-designer-customizer-specialist-1108824708?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (Argentina)",
+   "location_classes": [
+    "remote-argentina"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T19:30:16Z",
+   "salary": {
+    "min": 1400,
+    "max": 2200,
+    "currency": "USD",
+    "period": "month"
+   },
+   "roles": [
+    "ux-designer"
+   ],
+   "seniority": null,
+   "years": [
+    2,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "html-css",
+    "figma",
+    "ai",
+    "statistics",
+    "ecommerce",
+    "english"
+   ]
+  },
+  {
    "id": "jobicy:feed:167549",
    "company": "Enumerate",
    "title": "Full Stack AI Engineer",
@@ -26765,35 +27298,6 @@
     "bi",
     "cybersecurity",
     "healthtech",
-    "english"
-   ]
-  },
-  {
-   "id": "weworkremotely:feed:epam-systems-senior-web-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "company": "EPAM Systems",
-   "title": "Senior Web Application Security Engineer",
-   "url": "https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "ats": "weworkremotely",
-   "via": "We Work Remotely",
-   "location": "Remote (Anywhere in the World)",
-   "location_classes": [
-    "remote-global"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-11-05T21:24:38Z",
-   "salary": null,
-   "roles": [
-    "security-engineer"
-   ],
-   "seniority": "senior",
-   "years": [
-    5,
-    null
-   ],
-   "provinces": [],
-   "keywords": [
-    "cybersecurity",
-    "soc",
     "english"
    ]
   },
@@ -27086,39 +27590,6 @@
     "ecommerce",
     "saas",
     "spanish"
-   ]
-  },
-  {
-   "id": "himalayas:feed:featherless-ai/jobs/machine-learning-engineer-inference-optimization-1530595301",
-   "company": "Featherless AI",
-   "title": "Machine Learning Engineer — Inference Optimization",
-   "url": "https://himalayas.app/companies/featherless-ai/jobs/machine-learning-engineer-inference-optimization-1530595301?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (anywhere)",
-   "location_classes": [
-    "remote-global"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-11-24T03:46:12Z",
-   "salary": null,
-   "roles": [
-    "data-scientist"
-   ],
-   "seniority": null,
-   "years": null,
-   "provinces": [],
-   "keywords": [
-    "distributed-systems",
-    "low-latency",
-    "observability",
-    "kernel",
-    "gpu",
-    "machine-learning",
-    "deep-learning",
-    "pytorch",
-    "llm",
-    "inference"
    ]
   },
   {
@@ -28744,6 +29215,75 @@
    ]
   },
   {
+   "id": "jobicy:feed:167627",
+   "company": "Fluxon",
+   "title": "Staff Software Engineer",
+   "url": "https://jobicy.com/jobs/167627-staff-software-engineer-21",
+   "ats": "jobicy",
+   "via": "Jobicy",
+   "location": "Remote (Argentina)",
+   "location_classes": [
+    "remote-argentina"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T04:09:19Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": "staff",
+   "years": [
+    7,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "python",
+    "java",
+    "kotlin",
+    "javascript",
+    "typescript",
+    "golang",
+    "rust",
+    "csharp",
+    "dotnet",
+    "ruby",
+    "rails",
+    "swift",
+    "sql",
+    "nosql",
+    "react",
+    "react-native",
+    "angular",
+    "nextjs",
+    "django",
+    "fastapi",
+    "spring",
+    "kafka",
+    "aws",
+    "gcp",
+    "azure",
+    "docker",
+    "ci-cd",
+    "observability",
+    "serverless",
+    "postgresql",
+    "mysql",
+    "mongodb",
+    "redis",
+    "data-warehouse",
+    "ai",
+    "machine-learning",
+    "llm",
+    "ai-agents",
+    "mlops",
+    "nlp",
+    "soc",
+    "crypto",
+    "english"
+   ]
+  },
+  {
    "id": "himalayas:feed:fly/jobs/infrastructure-ops-engineer",
    "company": "Fly",
    "title": "Infrastructure Ops Engineer",
@@ -29562,6 +30102,124 @@
    ]
   },
   {
+   "id": "weworkremotely:feed:gitlab-director-of-engineering-database-excellence?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "company": "GitLab",
+   "title": "Director of Engineering, Database Excellence",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-director-of-engineering-database-excellence?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:33:21Z",
+   "salary": null,
+   "roles": [
+    "software-engineering-manager"
+   ],
+   "seniority": "head",
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "gcp",
+    "kubernetes",
+    "terraform",
+    "ansible",
+    "sre",
+    "postgresql",
+    "redis",
+    "elasticsearch",
+    "ai",
+    "cybersecurity"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:gitlab-director-of-engineering-dedicated-infrastructure-platforms?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "company": "GitLab",
+   "title": "Director of Engineering, Dedicated Infrastructure & Platforms",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-director-of-engineering-dedicated-infrastructure-platforms?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:33:38Z",
+   "salary": null,
+   "roles": [
+    "software-engineering-manager"
+   ],
+   "seniority": "head",
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "aws",
+    "terraform",
+    "ai",
+    "cybersecurity",
+    "soc",
+    "saas",
+    "govtech"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:gitlab-director-of-product-management-agentic-software-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "company": "GitLab",
+   "title": "Director of Product Management, Agentic Software Delivery",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-director-of-product-management-agentic-software-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T06:03:17Z",
+   "salary": null,
+   "roles": [
+    "product-manager"
+   ],
+   "seniority": "head",
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "ci-cd",
+    "observability",
+    "devops",
+    "ai",
+    "ai-agents",
+    "cybersecurity"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:gitlab-director-of-product-management-platforms?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "company": "GitLab",
+   "title": "Director of Product Management, Platforms",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-director-of-product-management-platforms?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T06:03:27Z",
+   "salary": null,
+   "roles": [
+    "product-manager"
+   ],
+   "seniority": "head",
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "ai",
+    "cybersecurity",
+    "saas"
+   ]
+  },
+  {
    "id": "weworkremotely:feed:glean-forward-deployed-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
    "company": "Glean",
    "title": "Forward Deployed Product Manager",
@@ -29684,6 +30342,71 @@
     "ai-agents",
     "privacy",
     "healthtech",
+    "saas"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:glean-forward-deployed-product-manager-life-sciences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "company": "Glean",
+   "title": "Forward Deployed Product Manager, Life Sciences",
+   "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-life-sciences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:33:38Z",
+   "salary": null,
+   "roles": [
+    "product-manager"
+   ],
+   "seniority": null,
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "embedded",
+    "servicenow",
+    "ai",
+    "llm",
+    "ai-agents",
+    "privacy",
+    "healthtech",
+    "biotech",
+    "saas"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:glean-forward-deployed-product-manager-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "company": "Glean",
+   "title": "Forward Deployed Product Manager, Manufacturing",
+   "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:33:38Z",
+   "salary": null,
+   "roles": [
+    "product-manager"
+   ],
+   "seniority": null,
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "embedded",
+    "servicenow",
+    "ai",
+    "llm",
+    "ai-agents",
+    "privacy",
+    "ecommerce",
+    "logistics",
+    "automotive",
     "saas"
    ]
   },
@@ -29904,6 +30627,40 @@
    ],
    "workplace": "remote",
    "posted_at": "2026-12-03T18:31:52Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": "staff",
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "terraform",
+    "observability",
+    "devops",
+    "sre",
+    "salesforce",
+    "ai",
+    "ai-agents",
+    "workflow-automation"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:grafana-labs-principal-technical-marketing-engineer-sweden-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "company": "Grafana Labs",
+   "title": "Principal Technical Marketing Engineer  | Sweden | Remote",
+   "url": "https://weworkremotely.com/remote-jobs/grafana-labs-principal-technical-marketing-engineer-sweden-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:34:51Z",
    "salary": null,
    "roles": [
     "software-engineer"
@@ -30419,7 +31176,7 @@
    "url": "https://www.getonbrd.com/jobs/team-lead-flutter-tribu-b2b-grupo-mariposa-remote",
    "ats": "getonboard",
    "via": "Get on Board",
-   "location": "Remote (Argentina, Peru, Ecuador, Chile, Mexico, Colombia, Centroamérica)",
+   "location": "Remote (Argentina, Perú, Ecuador, Chile, México, Colombia, Centroamérica)",
    "location_classes": [
     "remote-global"
    ],
@@ -30451,7 +31208,7 @@
    "url": "https://www.getonbrd.com/jobs/tech-lead-grupo-mariposa-remote-09e1",
    "ats": "getonboard",
    "via": "Get on Board",
-   "location": "Remote (Argentina, Ecuador, Peru, Chile, México, Colombia, Centroamérica)",
+   "location": "Remote (Argentina, Ecuador, Perú, Chile, México, Colombia, Centroamérica)",
    "location_classes": [
     "remote-global"
    ],
@@ -31064,6 +31821,35 @@
     "ai",
     "agile",
     "english"
+   ]
+  },
+  {
+   "id": "himalayas:feed:hellohello/jobs/sr-creative-front-end-engineer",
+   "company": "hellohello",
+   "title": "Sr. Creative Front-end Engineer",
+   "url": "https://himalayas.app/companies/hellohello/jobs/sr-creative-front-end-engineer?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (Argentina, Uruguay)",
+   "location_classes": [
+    "remote-latam"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T10:39:43Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": "senior",
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "webgl",
+    "ai",
+    "statistics"
    ]
   },
   {
@@ -31997,6 +32783,38 @@
    ]
   },
   {
+   "id": "himalayas:feed:hivex/jobs/flutter-developer-933154849",
+   "company": "Hivex",
+   "title": "Flutter Developer",
+   "url": "https://himalayas.app/companies/hivex/jobs/flutter-developer-933154849?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (anywhere)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T05:33:08Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": null,
+   "years": [
+    3,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "kotlin",
+    "swift",
+    "flutter",
+    "ios",
+    "android",
+    "english"
+   ]
+  },
+  {
    "id": "himalayas:feed:hivex/jobs/full-stack-python-react-developer-880151218",
    "company": "Hivex",
    "title": "Full Stack (Python & React) Developer",
@@ -32008,7 +32826,7 @@
     "remote-global"
    ],
    "workplace": "remote",
-   "posted_at": "2026-12-03T19:30:26Z",
+   "posted_at": "2026-12-06T17:02:18Z",
    "salary": null,
    "roles": [
     "software-engineer"
@@ -32412,80 +33230,13 @@
    ]
   },
   {
-   "id": "getonboard:feed:android-software-engineer-improving-remote",
-   "company": "Improving",
-   "title": "Android Software Engineer",
-   "url": "https://www.getonbrd.com/jobs/android-software-engineer-improving-remote",
-   "ats": "getonboard",
-   "via": "Get on Board",
-   "location": "Remote (Costa Rica, Peru, Mexico, Colombia, Argentina)",
-   "location_classes": [
-    "remote-latam"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-11-06T15:50:52Z",
-   "salary": null,
-   "roles": [
-    "software-engineer"
-   ],
-   "seniority": null,
-   "years": null,
-   "provinces": [],
-   "keywords": [
-    "java",
-    "kotlin",
-    "android",
-    "ci-cd",
-    "devops",
-    "test-automation",
-    "machine-learning",
-    "soc",
-    "agile",
-    "english"
-   ]
-  },
-  {
-   "id": "getonboard:feed:devops-engineer-improving-remote",
-   "company": "Improving",
-   "title": "DevOps Engineer",
-   "url": "https://www.getonbrd.com/jobs/devops-engineer-improving-remote",
-   "ats": "getonboard",
-   "via": "Get on Board",
-   "location": "Remote (Argentina, Peru, Colombia, Chile)",
-   "location_classes": [
-    "remote-latam"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-11-06T17:02:06Z",
-   "salary": null,
-   "roles": [
-    "devops-engineer"
-   ],
-   "seniority": null,
-   "years": [
-    4,
-    null
-   ],
-   "provinces": [],
-   "keywords": [
-    "aws",
-    "kubernetes",
-    "docker",
-    "terraform",
-    "ci-cd",
-    "devops",
-    "iam",
-    "english"
-   ]
-  },
-  {
    "id": "getonboard:feed:ingeniero-de-infraestructura-y-seguridad-improving-remote",
    "company": "Improving",
    "title": "Infrastructure and Security Engineer",
    "url": "https://www.getonbrd.com/jobs/ingeniero-de-infraestructura-y-seguridad-improving-remote",
    "ats": "getonboard",
    "via": "Get on Board",
-   "location": "Remote (Peru, Colombia, Chile, Argentina)",
+   "location": "Remote (Perú, Colombia, Chile, Argentina)",
    "location_classes": [
     "remote-latam"
    ],
@@ -32580,7 +33331,7 @@
    "url": "https://www.getonbrd.com/jobs/sap-datasphere-developer-consultant-improving-remote",
    "ats": "getonboard",
    "via": "Get on Board",
-   "location": "Remote (Argentina, México, Brazil)",
+   "location": "Remote (Argentina, México, Brasil)",
    "location_classes": [
     "remote-latam"
    ],
@@ -32611,7 +33362,7 @@
    "url": "https://www.getonbrd.com/jobs/sap-datasphere-engineer-improving-remote",
    "ats": "getonboard",
    "via": "Get on Board",
-   "location": "Remote (Argentina, Brazil)",
+   "location": "Remote (Argentina, Brasil)",
    "location_classes": [
     "remote-latam"
    ],
@@ -32644,7 +33395,7 @@
    "url": "https://www.getonbrd.com/jobs/senior-infrastructure-security-engineer-improving-remote",
    "ats": "getonboard",
    "via": "Get on Board",
-   "location": "Remote (Mexico, Colombia, Argentina, Costa Rica)",
+   "location": "Remote (México, Colombia, Argentina, Costa Rica)",
    "location_classes": [
     "remote-latam"
    ],
@@ -32940,6 +33691,36 @@
    ]
   },
   {
+   "id": "pinpoint:infor.pinpointhq.com:623380",
+   "company": "Infor",
+   "title": "Customer Success Executive",
+   "url": "https://careers.infor.com/en/postings/de890dbf-c5e7-4631-9775-16836a66b89f",
+   "ats": "pinpoint",
+   "location": "Remote",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": null,
+   "salary": null,
+   "roles": [],
+   "seniority": null,
+   "years": [
+    3,
+    5
+   ],
+   "provinces": [],
+   "keywords": [
+    "salesforce",
+    "ai",
+    "logistics",
+    "automotive",
+    "saas",
+    "govtech",
+    "crm"
+   ]
+  },
+  {
    "id": "pinpoint:infor.pinpointhq.com:605711",
    "company": "Infor",
    "title": "End of Studies Science Internship",
@@ -33044,6 +33825,29 @@
     "postgresql",
     "servicenow",
     "ai"
+   ]
+  },
+  {
+   "id": "pinpoint:infor.pinpointhq.com:627188",
+   "company": "Infor",
+   "title": "IT Support Specialist (m/f/d)",
+   "url": "https://careers.infor.com/en/postings/72f779e3-3a5d-438a-81d9-7589ac7f6f59",
+   "ats": "pinpoint",
+   "location": "Remote",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": null,
+   "salary": null,
+   "roles": [],
+   "seniority": null,
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "aws",
+    "servicenow",
+    "soc"
    ]
   },
   {
@@ -34190,36 +34994,6 @@
    ]
   },
   {
-   "id": "workday:iqvia/wd1/IQVIA:4a4a75e7755f1001a30a82cc53c00000",
-   "company": "IQVIA",
-   "title": "Assoc Site Activation Manager - Global Study Leadership",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Buenos-Aires-Argentina/Assoc-Site-Activation-Manager---Global-Study-Leadership_R1571575",
-   "ats": "workday",
-   "location": "Buenos Aires, Argentina; Mexico City, Mexico; São Paulo, Brazil; Bogota, Colombia",
-   "location_classes": [
-    "argentina",
-    "latam"
-   ],
-   "workplace": null,
-   "posted_at": "2026-10-15T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": null,
-   "years": [
-    5,
-    null
-   ],
-   "provinces": [
-    "CABA"
-   ],
-   "keywords": [
-    "gcp",
-    "ai",
-    "healthtech",
-    "biotech"
-   ]
-  },
-  {
    "id": "workday:iqvia/wd1/IQVIA:fff237f4220610440a4b3da70c750000",
    "company": "IQVIA",
    "title": "Associate Clinical Project Manager, RWE",
@@ -34246,34 +35020,6 @@
     "ai",
     "healthtech",
     "biotech"
-   ]
-  },
-  {
-   "id": "workday:iqvia/wd1/IQVIA:3e2c23aee988100736564213a1580000",
-   "company": "IQVIA",
-   "title": "Associate Medical Director (Nephrology or Endocrinology-metabolic diseases)",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Buenos-Aires-Argentina/Associate-Medical-Director--Nephrology-or-Endocrinology-metabolic-diseases-_R1583443",
-   "ats": "workday",
-   "location": "Buenos Aires, Argentina; Mexico City, Mexico; Santiago, Chile; São Paulo, Brazil",
-   "location_classes": [
-    "argentina",
-    "latam"
-   ],
-   "workplace": null,
-   "posted_at": "2026-12-04T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": "head",
-   "years": [
-    3,
-    5
-   ],
-   "provinces": [
-    "CABA"
-   ],
-   "keywords": [
-    "biotech",
-    "english"
    ]
   },
   {
@@ -34305,157 +35051,6 @@
    ]
   },
   {
-   "id": "workday:iqvia/wd1/IQVIA:4a4a75e7755f100157f6645394d30000",
-   "company": "IQVIA",
-   "title": "Clinical Lead - Global Study Leadership",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Buenos-Aires-Argentina/Clinical-Lead---Global-Study-Leadership_R1574263",
-   "ats": "workday",
-   "location": "Buenos Aires, Argentina; Mexico City, Mexico; Lima, Peru; São Paulo, Brazil; Bogota, Colombia",
-   "location_classes": [
-    "argentina",
-    "latam"
-   ],
-   "workplace": null,
-   "posted_at": "2026-10-14T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": "lead",
-   "years": [
-    5,
-    null
-   ],
-   "provinces": [
-    "CABA"
-   ],
-   "keywords": [
-    "gcp",
-    "healthtech",
-    "biotech"
-   ]
-  },
-  {
-   "id": "workday:iqvia/wd1/IQVIA:91983cb0d7041001f53761de40720000",
-   "company": "IQVIA",
-   "title": "Clinical Scientist in CNS  - LATAM",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Mexico-City-Mexico/Assoc-Clinical-Manager--Rater--in-CNS----LATAM_R1502615",
-   "ats": "workday",
-   "location": "Mexico City, Mexico; Buenos Aires, Argentina; Santiago, Chile; Lima, Peru; São Paulo, Brazil; Bogota, Colombia",
-   "location_classes": [
-    "latam",
-    "argentina"
-   ],
-   "workplace": null,
-   "posted_at": "2026-07-26T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": null,
-   "years": [
-    3,
-    null
-   ],
-   "provinces": [
-    "CABA"
-   ],
-   "keywords": [
-    "healthtech",
-    "biotech",
-    "english"
-   ]
-  },
-  {
-   "id": "workday:iqvia/wd1/IQVIA:07f32b3486dd1001a96d9cef513d0000",
-   "company": "IQVIA",
-   "title": "Clinical Trial Manager II, IQVIA Biotech",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Mexico-City-Mexico/Clinical-Trial-Manager-II--IQVIA-Biotech_R1576940",
-   "ats": "workday",
-   "location": "Mexico City, Mexico; Buenos Aires, Argentina; Columbia, Maryland, United States of America",
-   "location_classes": [
-    "latam",
-    "argentina",
-    "us-other"
-   ],
-   "workplace": null,
-   "posted_at": "2026-10-29T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": "mid",
-   "years": [
-    5,
-    null
-   ],
-   "provinces": [
-    "CABA"
-   ],
-   "keywords": [
-    "gcp",
-    "excel",
-    "healthtech",
-    "biotech",
-    "english"
-   ]
-  },
-  {
-   "id": "workday:iqvia/wd1/IQVIA:175e41a2ce741001fcd27a547b780000",
-   "company": "IQVIA",
-   "title": "Clinical Trial Manager II, IQVIA Biotech",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/So-Paulo-Brazil/Clinical-Trial-Manager-II--IQVIA-Biotech_R1520718",
-   "ats": "workday",
-   "location": "São Paulo, Brazil; Mexico City, Mexico; Buenos Aires, Argentina; Bogota, Colombia",
-   "location_classes": [
-    "latam",
-    "argentina"
-   ],
-   "workplace": null,
-   "posted_at": "2026-11-25T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": "mid",
-   "years": [
-    5,
-    null
-   ],
-   "provinces": [
-    "CABA"
-   ],
-   "keywords": [
-    "gcp",
-    "excel",
-    "healthtech",
-    "biotech",
-    "agile",
-    "english"
-   ]
-  },
-  {
-   "id": "workday:iqvia/wd1/IQVIA:9f5f9b5fed4c10010a5742958da90000",
-   "company": "IQVIA",
-   "title": "CRA 2, Argentina",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Buenos-Aires-Argentina/CRA-2--Argentina--IQVIA-Biotech_R1540400",
-   "ats": "workday",
-   "location": "Buenos Aires, Argentina",
-   "location_classes": [
-    "argentina"
-   ],
-   "workplace": null,
-   "posted_at": "2026-09-16T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": null,
-   "years": [
-    1,
-    null
-   ],
-   "provinces": [
-    "CABA"
-   ],
-   "keywords": [
-    "gcp",
-    "healthtech",
-    "biotech",
-    "agile"
-   ]
-  },
-  {
    "id": "workday:iqvia/wd1/IQVIA:a6e495bf0db81000b54752d7cebf0000",
    "company": "IQVIA",
    "title": "CRA1",
@@ -34474,91 +35069,6 @@
     2,
     null
    ],
-   "provinces": [
-    "CABA"
-   ],
-   "keywords": [
-    "biotech",
-    "english"
-   ]
-  },
-  {
-   "id": "workday:iqvia/wd1/IQVIA:57369b58f534100111c8446d8d2c0000",
-   "company": "IQVIA",
-   "title": "Global Study Assoc. Director - Single Sponsor Dedicated",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Buenos-Aires-Argentina/Global-Study-Assoc-Director---Single-Sponsor-Dedicated_R1571828",
-   "ats": "workday",
-   "location": "Buenos Aires, Argentina; Mexico City, Mexico; Lima, Peru; São Paulo, Brazil",
-   "location_classes": [
-    "argentina",
-    "latam"
-   ],
-   "workplace": null,
-   "posted_at": "2026-10-06T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": "head",
-   "years": [
-    5,
-    null
-   ],
-   "provinces": [
-    "CABA"
-   ],
-   "keywords": [
-    "gcp",
-    "grc",
-    "biotech"
-   ]
-  },
-  {
-   "id": "workday:iqvia/wd1/IQVIA:c3797db765dc1041801d1863af390000",
-   "company": "IQVIA",
-   "title": "Marketing Studio Ops Coordinator​ (Power BI/Snowflake) - Buenos Aires Hybrid",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Buenos-Aires-Argentina/Studio-Operations-Coordinator----Buenos-Aires--Hybrid-_R1578006",
-   "ats": "workday",
-   "location": "Buenos Aires, Argentina",
-   "location_classes": [
-    "argentina"
-   ],
-   "workplace": null,
-   "posted_at": "2026-11-26T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": null,
-   "years": [
-    3,
-    null
-   ],
-   "provinces": [
-    "CABA"
-   ],
-   "keywords": [
-    "snowflake",
-    "bi",
-    "excel",
-    "ai",
-    "biotech",
-    "english"
-   ]
-  },
-  {
-   "id": "workday:iqvia/wd1/IQVIA:bfefe370e3d310073bc9fd27f8ca0000",
-   "company": "IQVIA",
-   "title": "Medical Director, Gastroenterology",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Buenos-Aires-Argentina/Medical-Director--Gastroenterology_R1583803",
-   "ats": "workday",
-   "location": "Buenos Aires, Argentina; Mexico City, Mexico; Santiago, Chile; São Paulo, Brazil; Bogota, Colombia",
-   "location_classes": [
-    "argentina",
-    "latam"
-   ],
-   "workplace": null,
-   "posted_at": "2026-12-04T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": "head",
-   "years": null,
    "provinces": [
     "CABA"
    ],
@@ -34594,65 +35104,6 @@
     "gcp",
     "biotech",
     "english"
-   ]
-  },
-  {
-   "id": "workday:iqvia/wd1/IQVIA:fff237f42206104447b0725d073a0000",
-   "company": "IQVIA",
-   "title": "Pharmacovigilance Regulatory Reporting",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Buenos-Aires-Argentina/Pharmacovigilance-Regulatory-Reporting_R1579454",
-   "ats": "workday",
-   "location": "Buenos Aires, Argentina",
-   "location_classes": [
-    "argentina"
-   ],
-   "workplace": null,
-   "posted_at": "2026-11-26T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": null,
-   "years": [
-    1,
-    null
-   ],
-   "provinces": [
-    "CABA"
-   ],
-   "keywords": [
-    "compliance",
-    "biotech",
-    "english",
-    "spanish",
-    "portuguese"
-   ]
-  },
-  {
-   "id": "workday:iqvia/wd1/IQVIA:9e540197289d1001639faa2cf7370000",
-   "company": "IQVIA",
-   "title": "Pharmacovigilance Specialist with French",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Buenos-Aires-Argentina/Pharmacovigilance-Specialist-with-French_R1578325-1",
-   "ats": "workday",
-   "location": "Buenos Aires, Argentina",
-   "location_classes": [
-    "argentina"
-   ],
-   "workplace": null,
-   "posted_at": "2026-11-04T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": null,
-   "years": [
-    3,
-    null
-   ],
-   "provinces": [
-    "CABA"
-   ],
-   "keywords": [
-    "biotech",
-    "english",
-    "spanish",
-    "french"
    ]
   },
   {
@@ -34770,34 +35221,6 @@
    ]
   },
   {
-   "id": "workday:iqvia/wd1/IQVIA:0214ef06d7ce1050f7e9c1df4aba0000",
-   "company": "IQVIA",
-   "title": "Senior Medical Director, Hematology/Oncology",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Buenos-Aires-Argentina/Senior-Medical-Director--Hematology-Oncology_R1579908",
-   "ats": "workday",
-   "location": "Buenos Aires, Argentina",
-   "location_classes": [
-    "argentina"
-   ],
-   "workplace": null,
-   "posted_at": "2026-11-17T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": "head",
-   "years": [
-    5,
-    7
-   ],
-   "provinces": [
-    "CABA"
-   ],
-   "keywords": [
-    "gcp",
-    "biotech",
-    "english"
-   ]
-  },
-  {
    "id": "workday:iqvia/wd1/IQVIA:57369b58f5341000c2942b7c02820001",
    "company": "IQVIA",
    "title": "Site Activation Specialist, ICF Lead",
@@ -34824,6 +35247,35 @@
    ]
   },
   {
+   "id": "workday:iqvia/wd1/IQVIA:3e2c23aee9881006b2bb423f820b0000",
+   "company": "IQVIA",
+   "title": "Sr. Clinical Project Lead",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Buenos-Aires-Argentina/Sr-Clinical-Project-Lead_R1583492",
+   "ats": "workday",
+   "location": "Buenos Aires, Argentina; São Paulo, Brazil",
+   "location_classes": [
+    "argentina",
+    "latam"
+   ],
+   "workplace": null,
+   "posted_at": "2026-12-02T00:00:00.000Z",
+   "salary": null,
+   "roles": [],
+   "seniority": "lead",
+   "years": [
+    8,
+    null
+   ],
+   "provinces": [
+    "CABA"
+   ],
+   "keywords": [
+    "healthtech",
+    "biotech",
+    "english"
+   ]
+  },
+  {
    "id": "workday:iqvia/wd1/IQVIA:40430fbe0546100203331839a22e0000",
    "company": "IQVIA",
    "title": "Sr. Site Activation Specialist, IQVIA Biotech",
@@ -34847,6 +35299,70 @@
    ],
    "keywords": [
     "biotech"
+   ]
+  },
+  {
+   "id": "workday:iqvia/wd1/IQVIA:a1b96ca8208a1041c2b895ad3aee0001",
+   "company": "IQVIA",
+   "title": "Translation Quote Pricing Specialist",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Buenos-Aires-Argentina/Translation-Quote-Pricing-Specialist_R1578312-1",
+   "ats": "workday",
+   "location": "Buenos Aires, Argentina; Mexico City, Mexico; Guatemala City, Guatemala",
+   "location_classes": [
+    "argentina",
+    "latam"
+   ],
+   "workplace": null,
+   "posted_at": "2026-12-02T00:00:00.000Z",
+   "salary": null,
+   "roles": [],
+   "seniority": null,
+   "years": [
+    3,
+    null
+   ],
+   "provinces": [
+    "CABA"
+   ],
+   "keywords": [
+    "bi",
+    "excel",
+    "sap",
+    "salesforce",
+    "dynamics",
+    "payments",
+    "biotech",
+    "crm",
+    "english"
+   ]
+  },
+  {
+   "id": "workday:iqvia/wd1/IQVIA:fff237f422061043e42ff017a8b60000",
+   "company": "IQVIA",
+   "title": "Unblinded Assoc. Clinical Lead - Sponsor Dedicated",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Mexico-City-Mexico/Unblinded-Assoc-Clinical-Lead---Sponsor-Dedicated_R1581823",
+   "ats": "workday",
+   "location": "Mexico City, Mexico; Buenos Aires, Argentina; São Paulo, Brazil",
+   "location_classes": [
+    "latam",
+    "argentina"
+   ],
+   "workplace": null,
+   "posted_at": "2026-11-25T00:00:00.000Z",
+   "salary": null,
+   "roles": [],
+   "seniority": "lead",
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [
+    "CABA"
+   ],
+   "keywords": [
+    "gcp",
+    "biotech",
+    "english"
    ]
   },
   {
@@ -35456,67 +35972,6 @@
    ]
   },
   {
-   "id": "himalayas:feed:jobsity/jobs/mid-level-php-engineer",
-   "company": "Jobsity",
-   "title": "Mid-level PHP Engineer",
-   "url": "https://himalayas.app/companies/jobsity/jobs/mid-level-php-engineer?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (45 countries incl. Argentina)",
-   "location_classes": [
-    "remote-global"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-11-19T16:47:02Z",
-   "salary": null,
-   "roles": [
-    "software-engineer"
-   ],
-   "seniority": "mid",
-   "years": null,
-   "provinces": [],
-   "keywords": [
-    "php",
-    "aws",
-    "mysql",
-    "agile"
-   ]
-  },
-  {
-   "id": "himalayas:feed:jobsity/jobs/senior-full-stack-engineer-java-typescript",
-   "company": "Jobsity",
-   "title": "Senior Full-Stack Engineer (Java + TypeScript)",
-   "url": "https://himalayas.app/companies/jobsity/jobs/senior-full-stack-engineer-java-typescript?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (45 countries incl. Argentina)",
-   "location_classes": [
-    "remote-global"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-11-26T13:46:51Z",
-   "salary": null,
-   "roles": [
-    "software-engineer"
-   ],
-   "seniority": "senior",
-   "years": [
-    5,
-    null
-   ],
-   "provinces": [],
-   "keywords": [
-    "java",
-    "typescript",
-    "sql",
-    "html-css",
-    "spring",
-    "aws",
-    "test-automation",
-    "ai"
-   ]
-  },
-  {
    "id": "himalayas:feed:jobsity/jobs/senior-full-stack-node-engineer",
    "company": "Jobsity",
    "title": "Senior Full-Stack Node Engineer",
@@ -35951,6 +36406,87 @@
     "compliance",
     "soc2",
     "saas"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:keeper-security-senior-demo-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "company": "Keeper Security",
+   "title": "Senior Demo Platform Engineer",
+   "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-demo-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:31:54Z",
+   "salary": null,
+   "roles": [
+    "devops-engineer"
+   ],
+   "seniority": "senior",
+   "years": [
+    6,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "python",
+    "bash",
+    "aws",
+    "azure",
+    "docker",
+    "terraform",
+    "ci-cd",
+    "observability",
+    "devops",
+    "sre",
+    "ai",
+    "cybersecurity",
+    "iam",
+    "compliance"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:keeper-security-senior-devops-engineer-il5-fedramp-high?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "company": "Keeper Security",
+   "title": "Senior DevOps Engineer (IL5 / FedRAMP High)",
+   "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-il5-fedramp-high?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T06:04:53Z",
+   "salary": null,
+   "roles": [
+    "devops-engineer"
+   ],
+   "seniority": "senior",
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "python",
+    "bash",
+    "aws",
+    "azure",
+    "kubernetes",
+    "terraform",
+    "ci-cd",
+    "devops",
+    "sre",
+    "cybersecurity",
+    "soc",
+    "iam",
+    "compliance",
+    "iso-27001",
+    "soc2"
    ]
   },
   {
@@ -37149,41 +37685,6 @@
    ]
   },
   {
-   "id": "himalayas:feed:laravel/jobs/senior-site-reliability-engineer",
-   "company": "Laravel",
-   "title": "Senior Site Reliability Engineer",
-   "url": "https://himalayas.app/companies/laravel/jobs/senior-site-reliability-engineer?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (Argentina, Brazil, Denmark, Portugal, United Kingdom)",
-   "location_classes": [
-    "remote-global"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-12-02T16:52:41Z",
-   "salary": null,
-   "roles": [
-    "devops-engineer"
-   ],
-   "seniority": "senior",
-   "years": null,
-   "provinces": [],
-   "keywords": [
-    "golang",
-    "php",
-    "bash",
-    "laravel",
-    "distributed-systems",
-    "aws",
-    "kubernetes",
-    "docker",
-    "terraform",
-    "linux",
-    "observability",
-    "sre"
-   ]
-  },
-  {
    "id": "himalayas:feed:lateral-group/jobs/senior-net-blazor-engineer-latam",
    "company": "Lateral Group",
    "title": "Senior .NET / Blazor Engineer (LATAM)",
@@ -37891,6 +38392,37 @@
    ]
   },
   {
+   "id": "jobicy:feed:167671",
+   "company": "Lifted",
+   "title": "Senior QA Engineer - LATAM",
+   "url": "https://jobicy.com/jobs/167671-senior-qa-engineer-latam",
+   "ats": "jobicy",
+   "via": "Jobicy",
+   "location": "Remote (LATAM)",
+   "location_classes": [
+    "remote-latam"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T04:25:29Z",
+   "salary": null,
+   "roles": [
+    "qa-engineer"
+   ],
+   "seniority": "senior",
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "javascript",
+    "typescript",
+    "ci-cd",
+    "test-automation",
+    "agile"
+   ]
+  },
+  {
    "id": "himalayas:feed:lifted-an-upwork-company/jobs/106-backend-software-engineer-java-kotlin-aws-graphql-540743127",
    "company": "Lifted (an Upwork Company)",
    "title": "#106 - Backend Software Engineer - Java/Kotlin, AWS & GraphQL",
@@ -37960,6 +38492,41 @@
    "keywords": [
     "ai",
     "agile"
+   ]
+  },
+  {
+   "id": "himalayas:feed:lifted-an-upwork-company/jobs/143508-senior-salesforce-ai-integration-engineer-architect-agentforce-ape",
+   "company": "Lifted (an Upwork Company)",
+   "title": "#143508 - Senior Salesforce AI Integration Engineer / Architect (Agentforce, Ape",
+   "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/143508-senior-salesforce-ai-integration-engineer-architect-agentforce-ape?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (248 countries incl. Argentina)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T11:13:33Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": "senior",
+   "years": [
+    7,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "grpc",
+    "event-driven",
+    "distributed-systems",
+    "aws",
+    "salesforce",
+    "ai",
+    "llm",
+    "ai-agents",
+    "fp-a"
    ]
   },
   {
@@ -38202,31 +38769,6 @@
     "crm",
     "ux-research"
    ]
-  },
-  {
-   "id": "himalayas:feed:lucas-james-talent-partners/jobs/sales-engineer",
-   "company": "Lucas James Talent Partners",
-   "title": "Sales Engineer",
-   "url": "https://himalayas.app/companies/lucas-james-talent-partners/jobs/sales-engineer?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (45 countries incl. Argentina)",
-   "location_classes": [
-    "remote-global"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-11-19T17:27:12Z",
-   "salary": null,
-   "roles": [
-    "software-engineer"
-   ],
-   "seniority": null,
-   "years": [
-    5,
-    null
-   ],
-   "provinces": [],
-   "keywords": []
   },
   {
    "id": "himalayas:feed:lurecruiter/jobs/senior-integration-developer-mulesoft-informatica",
@@ -39207,41 +39749,6 @@
    ]
   },
   {
-   "id": "workday:mastercard/wd1/CorporateCareers:4101e90ffc741001fef695c73f310000",
-   "company": "Mastercard",
-   "title": "Senior Managing Consultant – Acquiring Subject Matter Expert, Advisors & Client Services, Data & Services",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Buenos-Aires-Argentina-Corrientes/Senior-Managing-Consultant---Acquiring-Subject-Matter-Expert--Advisors---Client-Services--Data---Services-_R-294078",
-   "ats": "workday",
-   "location": "Buenos Aires, Argentina (Corrientes)",
-   "location_classes": [
-    "argentina"
-   ],
-   "workplace": null,
-   "posted_at": "2026-11-06T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": "senior",
-   "years": [
-    5,
-    10
-   ],
-   "provinces": [
-    "CTE",
-    "CABA"
-   ],
-   "keywords": [
-    "bi",
-    "statistics",
-    "cybersecurity",
-    "grc",
-    "fintech",
-    "payments",
-    "ecommerce",
-    "travel",
-    "agile"
-   ]
-  },
-  {
    "id": "himalayas:feed:matrix-global/jobs/data-engineer-9777992656",
    "company": "Matrix Global",
    "title": "Data engineer",
@@ -39377,6 +39884,35 @@
     "devops",
     "sre",
     "soc"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:maven-clinic-senior-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "company": "Maven Clinic",
+   "title": "Senior Product Manager",
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T06:02:17Z",
+   "salary": null,
+   "roles": [
+    "product-manager"
+   ],
+   "seniority": "senior",
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "embedded",
+    "ai",
+    "healthtech"
    ]
   },
   {
@@ -40205,7 +40741,7 @@
    "url": "https://www.getonbrd.com/jobs/desarrollad-r-mobile-mediastream-remote",
    "ats": "getonboard",
    "via": "Get on Board",
-   "location": "Remote (Peru, Argentina, Mexico, Bolivia)",
+   "location": "Remote (Perú, Argentina, México, Bolivia)",
    "location_classes": [
     "remote-latam"
    ],
@@ -45160,39 +45696,6 @@
    ]
   },
   {
-   "id": "himalayas:feed:mercor/jobs/audio-engineer-fully-remote-upto-39-hr-5907254254",
-   "company": "Mercor",
-   "title": "Audio Engineer - Fully Remote | Upto $39/hr",
-   "url": "https://himalayas.app/companies/mercor/jobs/audio-engineer-fully-remote-upto-39-hr-5907254254?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (107 countries incl. Argentina)",
-   "location_classes": [
-    "remote-global"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-12-01T16:37:57Z",
-   "salary": {
-    "min": 39,
-    "max": 39,
-    "currency": "USD",
-    "period": "hour"
-   },
-   "roles": [
-    "software-engineer"
-   ],
-   "seniority": null,
-   "years": [
-    3,
-    null
-   ],
-   "provinces": [],
-   "keywords": [
-    "ai",
-    "english"
-   ]
-  },
-  {
    "id": "himalayas:feed:mercor/jobs/audiobook-qa-specialist-english",
    "company": "Mercor",
    "title": "Audiobook QA Specialist - English",
@@ -45676,6 +46179,40 @@
    ]
   },
   {
+   "id": "himalayas:feed:mercor/jobs/data-engineer-ai-model-evaluator",
+   "company": "Mercor",
+   "title": "Data Engineer - AI Model Evaluator",
+   "url": "https://himalayas.app/companies/mercor/jobs/data-engineer-ai-model-evaluator?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (107 countries incl. Argentina)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T11:19:04Z",
+   "salary": {
+    "min": 80,
+    "max": 80,
+    "currency": "USD",
+    "period": "hour"
+   },
+   "roles": [
+    "data-engineer"
+   ],
+   "seniority": null,
+   "years": [
+    2,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "etl",
+    "data-warehouse",
+    "ai"
+   ]
+  },
+  {
    "id": "himalayas:feed:mercor/jobs/data-science-evaluator-expert",
    "company": "Mercor",
    "title": "Data Science Evaluator - Expert",
@@ -46102,6 +46639,41 @@
     "ai",
     "english",
     "french"
+   ]
+  },
+  {
+   "id": "himalayas:feed:mercor/jobs/frontend-developer-fully-remote-upto-85-hr",
+   "company": "Mercor",
+   "title": "Frontend Developer - Fully Remote | Upto $85/hr",
+   "url": "https://himalayas.app/companies/mercor/jobs/frontend-developer-fully-remote-upto-85-hr?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (107 countries incl. Argentina)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T00:24:39Z",
+   "salary": {
+    "min": 85,
+    "max": 85,
+    "currency": "USD",
+    "period": "hour"
+   },
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": null,
+   "years": [
+    2,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "javascript",
+    "typescript",
+    "react",
+    "ai"
    ]
   },
   {
@@ -47042,6 +47614,36 @@
    ]
   },
   {
+   "id": "weworkremotely:feed:mercury-senior-product-manager-fraud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "company": "Mercury",
+   "title": "Senior Product Manager - Fraud",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-fraud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:33:54Z",
+   "salary": null,
+   "roles": [
+    "product-manager"
+   ],
+   "seniority": "senior",
+   "years": [
+    7,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "etl",
+    "machine-learning",
+    "fintech",
+    "saas"
+   ]
+  },
+  {
    "id": "meta:metacareers:1931026907586265",
    "company": "Meta",
    "title": "Enterprise Technical Sales Specialist, LATAM",
@@ -47512,6 +48114,48 @@
     "hpc",
     "machine-learning",
     "llm"
+   ]
+  },
+  {
+   "id": "himalayas:feed:micro1/jobs/it-operations-engineer",
+   "company": "micro1",
+   "title": "IT Operations Engineer",
+   "url": "https://himalayas.app/companies/micro1/jobs/it-operations-engineer?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (anywhere)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T21:20:22Z",
+   "salary": {
+    "min": 200000,
+    "max": 225000,
+    "currency": "USD",
+    "period": "year"
+   },
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": null,
+   "years": [
+    3,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "python",
+    "bash",
+    "aws",
+    "gcp",
+    "ai",
+    "cybersecurity",
+    "iam",
+    "iso-27001",
+    "soc2",
+    "logistics",
+    "saas"
    ]
   },
   {
@@ -48944,6 +49588,39 @@
     "seo",
     "english",
     "spanish"
+   ]
+  },
+  {
+   "id": "himalayas:feed:nacre-capital/jobs/head-of-product",
+   "company": "Nacre Capital",
+   "title": "Head of Product",
+   "url": "https://himalayas.app/companies/nacre-capital/jobs/head-of-product?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (45 countries incl. Argentina)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T11:27:56Z",
+   "salary": null,
+   "roles": [
+    "product-manager"
+   ],
+   "seniority": "head",
+   "years": [
+    6,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "ai",
+    "machine-learning",
+    "compliance",
+    "soc2",
+    "healthtech",
+    "biotech",
+    "english"
    ]
   },
   {
@@ -51929,43 +52606,6 @@
    ]
   },
   {
-   "id": "himalayas:feed:pavago/jobs/product-designer-ux-ui-design-systems-7347784044",
-   "company": "Pavago",
-   "title": "Product Designer - UX/UI & Design Systems",
-   "url": "https://himalayas.app/companies/pavago/jobs/product-designer-ux-ui-design-systems-7347784044?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (Argentina, Brazil, Colombia, Mexico)",
-   "location_classes": [
-    "remote-latam"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-12-02T19:30:15Z",
-   "salary": null,
-   "roles": [
-    "ux-designer"
-   ],
-   "seniority": null,
-   "years": [
-    2,
-    null
-   ],
-   "provinces": [],
-   "keywords": [
-    "javascript",
-    "html-css",
-    "figma",
-    "design-systems",
-    "spark",
-    "statistics",
-    "saas",
-    "product-analytics",
-    "agile",
-    "ux-research",
-    "english"
-   ]
-  },
-  {
    "id": "himalayas:feed:pavago/jobs/qa-automation-engineer-1742673287",
    "company": "Pavago",
    "title": "QA Automation Engineer",
@@ -52625,54 +53265,35 @@
    ]
   },
   {
-   "id": "workday:pfizer/wd1/PfizerCareers:5c9b9ae898051001b3de9295fbe60000",
+   "id": "workday:pfizer/wd1/PfizerCareers:d095f5b18f2f1001eabd225d9b9d0001",
    "company": "Pfizer",
-   "title": "Clinical Research Associate (CRA)",
-   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Argentina---Remote/Clinical-Research-Associate--CRA-_4960614",
+   "title": "Senior Manager, Vaccines Real-World Evidence Scientist / Epidemiologist",
+   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Poland---Warsaw/Senior-Manager--Vaccines-Real-World-Evidence-Scientist---Epidemiologist_4968485-2",
    "ats": "workday",
-   "location": "Argentina - Remote",
+   "location": "Poland - Warsaw; Peru - Lima; Lithuania - Vilnius; Argentina - Buenos Aires; Romania - Bucharest; Colombia - Bogota; Mexico - Mexico City; Slovakia - Bratislava; Portugal - Lisbon; Greece - Thessaloniki Pylaia; Greece-Thessaloniki Chortiatis; Denmark - Ballerup; Serbia - Belgrade; Netherlands - Capelle Ad Ijssel; Czech Republic - Prague; Croatia - Zagreb; Turkey - Istanbul; Brazil - Rio de Janeiro; Greece - Athens - N. Psychiko; Brazil - São Paulo; Costa Rica - San Jose; Spain - Madrid; Germany - Berlin",
    "location_classes": [
-    "remote-argentina"
+    "europe",
+    "latam",
+    "argentina",
+    "other",
+    "bay-area",
+    "spain"
    ],
-   "workplace": "remote",
-   "posted_at": "2026-11-27T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": null,
-   "years": null,
-   "provinces": [],
-   "keywords": [
-    "gcp",
-    "excel",
-    "ai",
-    "grc",
-    "healthtech"
-   ]
-  },
-  {
-   "id": "workday:pfizer/wd1/PfizerCareers:963a12dc315e1001b3f481aa211c0000",
-   "company": "Pfizer",
-   "title": "Senior Clinical Research Associate I (SCRA I)",
-   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Argentina---Remote/Senior-Clinical-Research-Associate-I--SCRA-I-_4960615",
-   "ats": "workday",
-   "location": "Argentina - Remote",
-   "location_classes": [
-    "remote-argentina"
-   ],
-   "workplace": "remote",
+   "workplace": null,
    "posted_at": "2026-11-27T00:00:00.000Z",
    "salary": null,
    "roles": [],
    "seniority": "senior",
    "years": [
-    3,
+    5,
     null
    ],
-   "provinces": [],
+   "provinces": [
+    "CABA"
+   ],
    "keywords": [
-    "gcp",
     "ai",
-    "grc",
+    "statistics",
     "healthtech",
     "biotech",
     "english"
@@ -52869,6 +53490,57 @@
     "sre",
     "cybersecurity",
     "iam"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:ping-identity-staff-software-engineer-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "company": "Ping Identity",
+   "title": "Staff Software Engineer, Machine Learning",
+   "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-engineer-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:34:51Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": "staff",
+   "years": [
+    6,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "python",
+    "java",
+    "sql",
+    "nosql",
+    "distributed-systems",
+    "aws",
+    "gcp",
+    "azure",
+    "kubernetes",
+    "docker",
+    "ci-cd",
+    "observability",
+    "devops",
+    "elasticsearch",
+    "spark",
+    "flink",
+    "etl",
+    "ai",
+    "machine-learning",
+    "llm",
+    "ai-agents",
+    "mlops",
+    "cybersecurity",
+    "iam",
+    "grc"
    ]
   },
   {
@@ -53247,6 +53919,100 @@
     "machine-learning",
     "llm",
     "statistics"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "company": "Pinterest",
+   "title": "Sr. Staff Software Engineer, Data Product Platform",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:33:21Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": "staff",
+   "years": [
+    12,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "spark",
+    "airflow",
+    "flink",
+    "etl",
+    "data-warehouse",
+    "ai",
+    "statistics"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:pinterest-sr-staff-software-engineer-notifications-growth-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "company": "Pinterest",
+   "title": "Sr. Staff Software Engineer, Notifications & Growth Platform",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-notifications-growth-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:33:22Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": "staff",
+   "years": [
+    10,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "ai",
+    "machine-learning",
+    "llm"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:pinterest-sr-ux-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "company": "Pinterest",
+   "title": "Sr. UX Engineer",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-ux-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T06:03:54Z",
+   "salary": null,
+   "roles": [
+    "ux-designer"
+   ],
+   "seniority": "senior",
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "kotlin",
+    "swift",
+    "ios",
+    "android",
+    "design-systems",
+    "ai"
    ]
   },
   {
@@ -53831,6 +54597,37 @@
    ]
   },
   {
+   "id": "jobicy:feed:167675",
+   "company": "Polygon Labs",
+   "title": "Senior Rust Engineer",
+   "url": "https://jobicy.com/jobs/167675-senior-rust-engineer",
+   "ats": "jobicy",
+   "via": "Jobicy",
+   "location": "Remote (APAC, EMEA, LATAM, Canada, USA)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T04:26:01Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": "senior",
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "rust",
+    "distributed-systems",
+    "observability",
+    "ai",
+    "fintech",
+    "payments",
+    "crypto",
+    "insurtech"
+   ]
+  },
+  {
    "id": "greenhouse:careerspomelo:6186973004",
    "company": "Pomelo",
    "title": "Sr DevOps & Cloud Engineer",
@@ -54024,18 +54821,18 @@
    ]
   },
   {
-   "id": "himalayas:feed:power-digital-marketing/jobs/senior-data-product-engineer",
+   "id": "himalayas:feed:power-digital-marketing/jobs/senior-data-product-engineer-2598926803",
    "company": "Power Digital Marketing",
    "title": "Senior Data Product Engineer",
-   "url": "https://himalayas.app/companies/power-digital-marketing/jobs/senior-data-product-engineer?utm_source=api",
+   "url": "https://himalayas.app/companies/power-digital-marketing/jobs/senior-data-product-engineer-2598926803?utm_source=api",
    "ats": "himalayas",
    "via": "Himalayas",
-   "location": "Remote (46 countries incl. Argentina)",
+   "location": "Remote (56 countries incl. Argentina)",
    "location_classes": [
     "remote-global"
    ],
    "workplace": "remote",
-   "posted_at": "2026-11-26T11:41:40Z",
+   "posted_at": "2026-12-05T20:19:24Z",
    "salary": null,
    "roles": [
     "software-engineer"
@@ -54059,45 +54856,6 @@
     "llm",
     "statistics",
     "english"
-   ]
-  },
-  {
-   "id": "himalayas:feed:productiv-team/jobs/backend-nestjs-developer-latam",
-   "company": "Productiv Team",
-   "title": "Backend NestJs Developer (LATAM)",
-   "url": "https://himalayas.app/companies/productiv-team/jobs/backend-nestjs-developer-latam?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (45 countries incl. Argentina)",
-   "location_classes": [
-    "remote-latam"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-11-05T21:10:16Z",
-   "salary": null,
-   "roles": [
-    "software-engineer"
-   ],
-   "seniority": null,
-   "years": null,
-   "provinces": [],
-   "keywords": [
-    "typescript",
-    "nodejs",
-    "nestjs",
-    "microservices",
-    "distributed-systems",
-    "aws",
-    "kubernetes",
-    "docker",
-    "observability",
-    "postgresql",
-    "ai",
-    "ai-agents",
-    "soc",
-    "iam",
-    "payments",
-    "crm"
    ]
   },
   {
@@ -56246,6 +57004,74 @@
    ]
   },
   {
+   "id": "weworkremotely:feed:reddit-senior-data-scientist-consumer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "company": "Reddit",
+   "title": "Senior Data Scientist - Consumer",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-consumer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T06:01:51Z",
+   "salary": null,
+   "roles": [
+    "data-scientist"
+   ],
+   "seniority": "senior",
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "python",
+    "sql",
+    "etl",
+    "ai",
+    "statistics"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "company": "Reddit",
+   "title": "Senior Data Scientist, Ads",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:32:32Z",
+   "salary": null,
+   "roles": [
+    "data-scientist"
+   ],
+   "seniority": "senior",
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "python",
+    "sql",
+    "gcp",
+    "spark",
+    "hadoop",
+    "ai",
+    "machine-learning",
+    "pytorch",
+    "tensorflow",
+    "statistics",
+    "adtech"
+   ]
+  },
+  {
    "id": "himalayas:feed:refindable/jobs/web-developer",
    "company": "Refindable",
    "title": "Web Developer",
@@ -56487,48 +57313,6 @@
    ]
   },
   {
-   "id": "jobicy:feed:157724",
-   "company": "RevenueCat",
-   "title": "Senior Data Scientist, Product",
-   "url": "https://jobicy.com/jobs/157724-senior-data-scientist-product-2",
-   "ats": "jobicy",
-   "via": "Jobicy",
-   "location": "Remote (EMEA, LATAM, Canada, USA)",
-   "location_classes": [
-    "remote-global"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-11-29T03:30:13Z",
-   "salary": {
-    "min": 220000,
-    "max": 220000,
-    "currency": "USD",
-    "period": "year"
-   },
-   "roles": [
-    "data-scientist"
-   ],
-   "seniority": "senior",
-   "years": [
-    5,
-    null
-   ],
-   "provinces": [],
-   "keywords": [
-    "python",
-    "sql",
-    "aws",
-    "postgresql",
-    "snowflake",
-    "dbt",
-    "etl",
-    "llm",
-    "statistics",
-    "soc",
-    "product-analytics"
-   ]
-  },
-  {
    "id": "jobicy:feed:166686",
    "company": "RevenueCat",
    "title": "Site Reliability Engineer - SWE",
@@ -56605,7 +57389,7 @@
    "url": "https://www.getonbrd.com/jobs/lead-voip-engineer-asterisk-vicidial-ringvex-llc-remote",
    "ats": "getonboard",
    "via": "Get on Board",
-   "location": "Remote (Peru, Argentina, Panama, Costa Rica, Uruguay, Ecuador, México, Chile, Colombia, Brazil)",
+   "location": "Remote (Perú, Argentina, Panama, Costa Rica, Uruguay, Ecuador, México, Chile, Colombia, Brasil)",
    "location_classes": [
     "remote-latam"
    ],
@@ -57661,47 +58445,6 @@
    ]
   },
   {
-   "id": "himalayas:feed:sagan-recruitment/jobs/product-ui-ux-designer-hr31536da",
-   "company": "Sagan Recruitment",
-   "title": "Product UI/UX Designer - (HR31536DA)",
-   "url": "https://himalayas.app/companies/sagan-recruitment/jobs/product-ui-ux-designer-hr31536da?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (Argentina)",
-   "location_classes": [
-    "remote-argentina"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-11-06T00:03:49Z",
-   "salary": {
-    "min": 2500,
-    "max": 4500,
-    "currency": "USD",
-    "period": "month"
-   },
-   "roles": [
-    "ux-designer"
-   ],
-   "seniority": null,
-   "years": [
-    3,
-    5
-   ],
-   "provinces": [],
-   "keywords": [
-    "html-css",
-    "figma",
-    "design-systems",
-    "ai",
-    "machine-learning",
-    "llm",
-    "ecommerce",
-    "saas",
-    "agile",
-    "english"
-   ]
-  },
-  {
    "id": "himalayas:feed:salesforce/jobs/solution-engineer-data-foundation-ai-specialist",
    "company": "Salesforce",
    "title": "Solution Engineer – Data Foundation (AI Specialist)",
@@ -57784,6 +58527,33 @@
     "ai",
     "low-code",
     "iam"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:samsara-director-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "company": "Samsara",
+   "title": "Director, Product Design",
+   "url": "https://weworkremotely.com/remote-jobs/samsara-director-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T06:01:51Z",
+   "salary": null,
+   "roles": [
+    "product-manager"
+   ],
+   "seniority": "head",
+   "years": [
+    4,
+    6
+   ],
+   "provinces": [],
+   "keywords": [
+    "design-systems"
    ]
   },
   {
@@ -58712,49 +59482,6 @@
    ]
   },
   {
-   "id": "himalayas:feed:selection-book/jobs/senior-product-engineer-full-stack-3d-visualization-remote-english-mandatory",
-   "company": "Selection Book",
-   "title": "Senior Product Engineer (Full-Stack + 3D Visualization) Remote English Mandatory",
-   "url": "https://himalayas.app/companies/selection-book/jobs/senior-product-engineer-full-stack-3d-visualization-remote-english-mandatory?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (Argentina, Brazil, Colombia, Mexico)",
-   "location_classes": [
-    "remote-latam"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-11-19T17:30:49Z",
-   "salary": null,
-   "roles": [
-    "software-engineer"
-   ],
-   "seniority": "senior",
-   "years": [
-    4,
-    null
-   ],
-   "provinces": [],
-   "keywords": [
-    "python",
-    "javascript",
-    "typescript",
-    "sql",
-    "react",
-    "html-css",
-    "tailwind",
-    "webgl",
-    "nodejs",
-    "aws",
-    "docker",
-    "ci-cd",
-    "ai",
-    "llm",
-    "gaming",
-    "seo",
-    "english"
-   ]
-  },
-  {
    "id": "himalayas:feed:selection-book/jobs/ux-ui-designer-semi-senior",
    "company": "Selection Book",
    "title": "UX/UI Designer (Semi Senior)",
@@ -59118,24 +59845,69 @@
    ]
   },
   {
-   "id": "himalayas:feed:sezzle/jobs/senior-security-engineer-detection-response-3312557961",
+   "id": "weworkremotely:feed:sezzle-senior-payments-engineer-acquiring-payment-processing-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
    "company": "Sezzle",
-   "title": "Senior Security Engineer, Detection & Response",
-   "url": "https://himalayas.app/companies/sezzle/jobs/senior-security-engineer-detection-response-3312557961?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (Argentina)",
+   "title": "Senior Payments Engineer — Acquiring & Payment Processing",
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
    "location_classes": [
-    "remote-argentina"
+    "remote-global"
    ],
    "workplace": "remote",
-   "posted_at": "2026-11-19T17:26:37Z",
-   "salary": {
-    "min": 5000,
-    "max": 9500,
-    "currency": "USD",
-    "period": "month"
-   },
+   "posted_at": "2026-12-05T18:31:39Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": "senior",
+   "years": [
+    8,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "python",
+    "typescript",
+    "golang",
+    "sql",
+    "react",
+    "react-native",
+    "microservices",
+    "kafka",
+    "rabbitmq",
+    "aws",
+    "kubernetes",
+    "ansible",
+    "ci-cd",
+    "observability",
+    "devops",
+    "postgresql",
+    "mysql",
+    "elasticsearch",
+    "ai",
+    "llm",
+    "soc2",
+    "fintech",
+    "payments",
+    "ecommerce"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:sezzle-senior-security-engineer-detection-response-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "company": "Sezzle",
+   "title": "Senior Security Engineer, Detection & Response",
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-security-engineer-detection-response-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T06:01:31Z",
+   "salary": null,
    "roles": [
     "security-engineer"
    ],
@@ -60956,6 +61728,39 @@
    ]
   },
   {
+   "id": "himalayas:feed:solvo-global/jobs/ingeniero-de-datos-aws-y-etl",
+   "company": "Solvo Global",
+   "title": "Ingeniero de Datos AWS y ETL",
+   "url": "https://himalayas.app/companies/solvo-global/jobs/ingeniero-de-datos-aws-y-etl?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (45 countries incl. Argentina)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T14:41:11Z",
+   "salary": null,
+   "roles": [
+    "data-engineer"
+   ],
+   "seniority": null,
+   "years": [
+    3,
+    4
+   ],
+   "provinces": [],
+   "keywords": [
+    "python",
+    "sql",
+    "aws",
+    "etl",
+    "data-warehouse",
+    "bi",
+    "english"
+   ]
+  },
+  {
    "id": "himalayas:feed:solvo-global/jobs/ingeniero-de-datos-etl-y-aws",
    "company": "Solvo Global",
    "title": "Ingeniero de Datos ETL y AWS",
@@ -61067,41 +61872,6 @@
    ]
   },
   {
-   "id": "himalayas:feed:somnio-software/jobs/senior-ai-engineer",
-   "company": "Somnio Software",
-   "title": "Senior AI Engineer",
-   "url": "https://himalayas.app/companies/somnio-software/jobs/senior-ai-engineer?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (45 countries incl. Argentina)",
-   "location_classes": [
-    "remote-global"
-   ],
-   "workplace": "remote",
-   "posted_at": "2026-11-27T23:16:52Z",
-   "salary": null,
-   "roles": [
-    "data-scientist"
-   ],
-   "seniority": "senior",
-   "years": [
-    6,
-    null
-   ],
-   "provinces": [],
-   "keywords": [
-    "golang",
-    "flutter",
-    "azure",
-    "docker",
-    "ci-cd",
-    "observability",
-    "ai",
-    "llm",
-    "english"
-   ]
-  },
-  {
    "id": "himalayas:feed:somnio-software/jobs/senior-full-stack-engineer",
    "company": "Somnio Software",
    "title": "Senior Full Stack Engineer",
@@ -61138,6 +61908,41 @@
     "docker",
     "ci-cd",
     "postgresql",
+    "ai",
+    "llm",
+    "english"
+   ]
+  },
+  {
+   "id": "himalayas:feed:somnio-software/jobs/senior-go-developer",
+   "company": "Somnio Software",
+   "title": "Senior Go Developer",
+   "url": "https://himalayas.app/companies/somnio-software/jobs/senior-go-developer?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (56 countries incl. Argentina)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T15:57:51Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": "senior",
+   "years": [
+    6,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "golang",
+    "flutter",
+    "azure",
+    "docker",
+    "ci-cd",
+    "observability",
     "ai",
     "llm",
     "english"
@@ -61891,6 +62696,92 @@
    ]
   },
   {
+   "id": "himalayas:feed:stefanini/jobs/desarrollador-sap-abap",
+   "company": "Stefanini",
+   "title": "Desarrollador SAP ABAP",
+   "url": "https://himalayas.app/companies/stefanini/jobs/desarrollador-sap-abap?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (Argentina)",
+   "location_classes": [
+    "remote-argentina"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T00:58:17Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": null,
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "abap",
+    "sap"
+   ]
+  },
+  {
+   "id": "himalayas:feed:stefanini/jobs/ingeniero-de-datos-e-integraciones",
+   "company": "Stefanini",
+   "title": "Ingeniero de Datos e Integraciones",
+   "url": "https://himalayas.app/companies/stefanini/jobs/ingeniero-de-datos-e-integraciones?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (Argentina)",
+   "location_classes": [
+    "remote-argentina"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T06:43:17Z",
+   "salary": null,
+   "roles": [
+    "data-engineer"
+   ],
+   "seniority": null,
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "python",
+    "java",
+    "scala",
+    "sql",
+    "aws",
+    "gcp",
+    "azure",
+    "postgresql",
+    "mysql",
+    "etl",
+    "sap",
+    "salesforce",
+    "llm",
+    "crm"
+   ]
+  },
+  {
+   "id": "himalayas:feed:stefanini/jobs/ingeniero-de-ia-aplicada-y-automatizacion-semi-senior-avanzado-senior",
+   "company": "Stefanini",
+   "title": "Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior",
+   "url": "https://himalayas.app/companies/stefanini/jobs/ingeniero-de-ia-aplicada-y-automatizacion-semi-senior-avanzado-senior?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (Argentina)",
+   "location_classes": [
+    "remote-argentina"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T00:11:38Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": "mid",
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "ai"
+   ]
+  },
+  {
    "id": "himalayas:feed:streamkap/jobs/senior-streaming-engineer",
    "company": "Streamkap",
    "title": "Senior Streaming Engineer",
@@ -62162,6 +63053,34 @@
     "cybersecurity",
     "soc",
     "privacy",
+    "saas"
+   ]
+  },
+  {
+   "id": "jobicy:feed:154552",
+   "company": "Supabase",
+   "title": "Engineering Manager",
+   "url": "https://jobicy.com/jobs/154552-engineering-manager-9",
+   "ats": "jobicy",
+   "via": "Jobicy",
+   "location": "Remote (Anywhere)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T03:11:11Z",
+   "salary": null,
+   "roles": [
+    "software-engineering-manager"
+   ],
+   "seniority": null,
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "postgresql",
     "saas"
    ]
   },
@@ -62770,6 +63689,35 @@
     "ai",
     "statistics",
     "soc"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:tailscale-product-designer-docs-learning-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "company": "Tailscale",
+   "title": "Product Designer, Docs & Learning",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T06:02:14Z",
+   "salary": null,
+   "roles": [
+    "ux-designer"
+   ],
+   "seniority": null,
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "html-css",
+    "ai",
+    "statistics"
    ]
   },
   {
@@ -63878,6 +64826,40 @@
    "keywords": []
   },
   {
+   "id": "himalayas:feed:techfund/jobs/ai-security-engineer",
+   "company": "TECHFUND",
+   "title": "AI Security Engineer",
+   "url": "https://himalayas.app/companies/techfund/jobs/ai-security-engineer?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (anywhere)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T05:02:57Z",
+   "salary": {
+    "min": 125000,
+    "max": 175000,
+    "currency": "USD",
+    "period": "year"
+   },
+   "roles": [
+    "security-engineer"
+   ],
+   "seniority": null,
+   "years": [
+    1,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "ai",
+    "cybersecurity",
+    "english"
+   ]
+  },
+  {
    "id": "himalayas:feed:teladoc-health/jobs/senior-network-engineer-argentina",
    "company": "Teladoc Health",
    "title": "Senior, Network Engineer - Argentina",
@@ -64496,6 +65478,41 @@
    ]
   },
   {
+   "id": "himalayas:feed:tether-operations-limited/jobs/technical-product-manager-p2p-core-100-remote-4115499834",
+   "company": "Tether Operations Limited",
+   "title": "Technical Product Manager, P2P Core (100% Remote)",
+   "url": "https://himalayas.app/companies/tether-operations-limited/jobs/technical-product-manager-p2p-core-100-remote-4115499834?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (Argentina)",
+   "location_classes": [
+    "remote-argentina"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T22:59:07Z",
+   "salary": null,
+   "roles": [
+    "product-manager"
+   ],
+   "seniority": null,
+   "years": [
+    8,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "javascript",
+    "rust",
+    "distributed-systems",
+    "embedded",
+    "ai",
+    "privacy",
+    "fintech",
+    "crypto",
+    "english"
+   ]
+  },
+  {
    "id": "himalayas:feed:the-agency-fund/jobs/ai-engineer",
    "company": "The Agency Fund",
    "title": "AI Engineer",
@@ -64597,6 +65614,44 @@
     "payments",
     "english",
     "spanish"
+   ]
+  },
+  {
+   "id": "himalayas:feed:thehivecareers/jobs/software-engineer-6219273850",
+   "company": "TheHiveCareers",
+   "title": "Software Engineer",
+   "url": "https://himalayas.app/companies/thehivecareers/jobs/software-engineer-6219273850?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (56 countries incl. Argentina)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:19:41Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": null,
+   "years": [
+    3,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "python",
+    "java",
+    "javascript",
+    "typescript",
+    "csharp",
+    "aws",
+    "gcp",
+    "azure",
+    "ci-cd",
+    "devops",
+    "hadoop",
+    "agile"
    ]
   },
   {
@@ -65738,6 +66793,34 @@
    ]
   },
   {
+   "id": "phenom:jobs.thermofisher.com/TFSCGLOBAL/global/en:R-01378480",
+   "company": "Thermo Fisher Scientific",
+   "title": "FSP Sourcer  (6-Month Fixed-Term Contract)",
+   "url": "https://jobs.thermofisher.com/global/en/job/R-01378480",
+   "ats": "phenom",
+   "location": "Remote, São Paulo, Brazil; Remote, Argentina; Remote, Colombia; Remote, Lima, Peru; Santiago de Chile, Region Metropolitana de Santiago, Chile",
+   "location_classes": [
+    "latam",
+    "remote-argentina"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T00:00:00.000Z",
+   "salary": null,
+   "roles": [],
+   "seniority": null,
+   "years": [
+    2,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "excel",
+    "biotech",
+    "crm",
+    "english"
+   ]
+  },
+  {
    "id": "phenom:jobs.thermofisher.com/TFSCGLOBAL/global/en:R-01370976",
    "company": "Thermo Fisher Scientific",
    "title": "FSP Sr Clinical Research Associate",
@@ -66123,6 +67206,34 @@
     "gcp",
     "excel",
     "biotech"
+   ]
+  },
+  {
+   "id": "phenom:jobs.thermofisher.com/TFSCGLOBAL/global/en:R-01378479",
+   "company": "Thermo Fisher Scientific",
+   "title": "Recruiter - (6-Month Fixed-Term Contract)",
+   "url": "https://jobs.thermofisher.com/global/en/job/R-01378479",
+   "ats": "phenom",
+   "location": "Remote, São Paulo, Brazil; Remote, Argentina; Remote, Colombia; Remote, Lima, Peru; Santiago de Chile, Region Metropolitana de Santiago, Chile",
+   "location_classes": [
+    "latam",
+    "remote-argentina"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T00:00:00.000Z",
+   "salary": null,
+   "roles": [],
+   "seniority": null,
+   "years": [
+    2,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "excel",
+    "biotech",
+    "crm",
+    "english"
    ]
   },
   {
@@ -66952,6 +68063,38 @@
     "ecommerce",
     "logistics",
     "automotive",
+    "english"
+   ]
+  },
+  {
+   "id": "himalayas:feed:tonic3/jobs/data-engineer-microsoft-fabric-data-pipelines",
+   "company": "Tonic3",
+   "title": "Data Engineer — Microsoft Fabric & Data Pipelines",
+   "url": "https://himalayas.app/companies/tonic3/jobs/data-engineer-microsoft-fabric-data-pipelines?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (Argentina, Brazil)",
+   "location_classes": [
+    "remote-latam"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T17:07:07Z",
+   "salary": null,
+   "roles": [
+    "data-engineer"
+   ],
+   "seniority": null,
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "python",
+    "sql",
+    "azure",
+    "spark",
+    "etl",
+    "data-warehouse",
+    "bi",
+    "agile",
     "english"
    ]
   },
@@ -68250,7 +69393,7 @@
     "remote-global"
    ],
    "workplace": "remote",
-   "posted_at": "2026-11-19T17:45:45Z",
+   "posted_at": "2026-12-06T17:06:38Z",
    "salary": {
     "min": 42635,
     "max": 46635,
@@ -69355,6 +70498,71 @@
    ]
   },
   {
+   "id": "himalayas:feed:turing/jobs/ml-ai-systems-engineer",
+   "company": "Turing",
+   "title": "ML/AI Systems Engineer",
+   "url": "https://himalayas.app/companies/turing/jobs/ml-ai-systems-engineer?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (45 countries incl. Argentina)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T07:03:42Z",
+   "salary": null,
+   "roles": [
+    "devops-engineer"
+   ],
+   "seniority": null,
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "python",
+    "ai",
+    "machine-learning",
+    "llm",
+    "ai-agents"
+   ]
+  },
+  {
+   "id": "himalayas:feed:turing/jobs/senior-software-engineer-devops",
+   "company": "Turing",
+   "title": "Senior Software Engineer – DevOps",
+   "url": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-devops?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (45 countries incl. Argentina)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T05:07:28Z",
+   "salary": null,
+   "roles": [
+    "devops-engineer"
+   ],
+   "seniority": "senior",
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "python",
+    "java",
+    "golang",
+    "spring",
+    "aws",
+    "docker",
+    "ci-cd",
+    "devops",
+    "ai",
+    "llm",
+    "agile"
+   ]
+  },
+  {
    "id": "himalayas:feed:turing/jobs/swe-bench-engineer-c",
    "company": "Turing",
    "title": "SWE Bench Engineer - C#",
@@ -69840,6 +71048,45 @@
     "cybersecurity",
     "soc",
     "iam",
+    "fintech",
+    "payments",
+    "crypto"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:twilio-principal-machine-learning-engineer-l5?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "company": "Twilio",
+   "title": "Principal, Machine Learning Engineer (L5)",
+   "url": "https://weworkremotely.com/remote-jobs/twilio-principal-machine-learning-engineer-l5?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T18:32:15Z",
+   "salary": null,
+   "roles": [
+    "data-scientist"
+   ],
+   "seniority": "staff",
+   "years": [
+    10,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "python",
+    "aws",
+    "gcp",
+    "azure",
+    "ai",
+    "machine-learning",
+    "llm",
+    "ai-agents",
+    "recommender-systems",
+    "statistics",
     "fintech",
     "payments",
     "crypto"
@@ -72133,27 +73380,6 @@
    ]
   },
   {
-   "id": "phenom:careers.verisure.com/VERIGLOBAL/global/en:r2026100909",
-   "company": "Verisure",
-   "title": "Operador de Televenta & Telecierre",
-   "url": "https://careers.verisure.com/global/en/job/r2026100909",
-   "ats": "phenom",
-   "location": "Ciudad de Buenos Aires, Argentina",
-   "location_classes": [
-    "argentina"
-   ],
-   "workplace": null,
-   "posted_at": "2026-11-06T00:00:00.000Z",
-   "salary": null,
-   "roles": [],
-   "seniority": null,
-   "years": null,
-   "provinces": [
-    "CABA"
-   ],
-   "keywords": []
-  },
-  {
    "id": "phenom:careers.verisure.com/VERIGLOBAL/global/en:r2026120083",
    "company": "Verisure",
    "title": "operador tctv",
@@ -72817,18 +74043,18 @@
    ]
   },
   {
-   "id": "himalayas:feed:welo-global/jobs/english-to-armenian-review-lead-for-ui-marketing-product-content",
+   "id": "jobicy:feed:159215",
    "company": "Welo Global",
    "title": "English to Armenian Review Lead for UI, Marketing & Product Content",
-   "url": "https://himalayas.app/companies/welo-global/jobs/english-to-armenian-review-lead-for-ui-marketing-product-content?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (58 countries incl. Argentina)",
+   "url": "https://jobicy.com/jobs/159215-english-to-armenian-review-lead-for-ui-marketing-product-content",
+   "ats": "jobicy",
+   "via": "Jobicy",
+   "location": "Remote (Argentina, Australia, Austria, Belgium, Brazil, Bulgaria, Canada, China, Costa Rica, Croatia, Czechia, Denmark, Finland, France, Germany, Greece, Hong Kong, Hungary, Ireland, Israel, Italy, Japan, Lithuania, Malaysia, Mexico, Netherlands, New Zealand, Norway, Philippines, Poland, Portugal, Romania, Singapore, South Korea, Spain, Sweden, Switzerland, Thailand, Türkiye, UAE, UK, USA, Vietnam)",
    "location_classes": [
     "remote-global"
    ],
    "workplace": "remote",
-   "posted_at": "2026-11-19T17:32:17Z",
+   "posted_at": "2026-12-06T03:13:33Z",
    "salary": null,
    "roles": [
     "ux-designer"
@@ -72907,6 +74133,66 @@
    ]
   },
   {
+   "id": "jobicy:feed:167676",
+   "company": "Welo Global",
+   "title": "English to Bosnian Review Lead for UI, Marketing & Product Content",
+   "url": "https://jobicy.com/jobs/167676-english-to-bosnian-review-lead-for-ui-marketing-product-content",
+   "ats": "jobicy",
+   "via": "Jobicy",
+   "location": "Remote (Argentina, Australia, Austria, Belgium, Brazil, Bulgaria, Canada, China, Costa Rica, Croatia, Czechia, Denmark, Finland, France, Germany, Greece, Hong Kong, Hungary, Ireland, Israel, Italy, Japan, Lithuania, Malaysia, Mexico, Netherlands, New Zealand, Norway, Philippines, Poland, Portugal, Romania, Singapore, South Korea, Spain, Sweden, Switzerland, Thailand, Türkiye, UAE, UK, USA, Vietnam)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T04:26:28Z",
+   "salary": null,
+   "roles": [
+    "ux-designer"
+   ],
+   "seniority": "lead",
+   "years": [
+    3,
+    5
+   ],
+   "provinces": [],
+   "keywords": [
+    "ai",
+    "nlp",
+    "biotech",
+    "english"
+   ]
+  },
+  {
+   "id": "jobicy:feed:159220",
+   "company": "Welo Global",
+   "title": "English to Estonian Review Lead for UI, Marketing & Product Content",
+   "url": "https://jobicy.com/jobs/159220-english-to-estonian-review-lead-for-ui-marketing-product-content",
+   "ats": "jobicy",
+   "via": "Jobicy",
+   "location": "Remote (Argentina, Australia, Austria, Belgium, Brazil, Bulgaria, Canada, China, Costa Rica, Croatia, Czechia, Denmark, Finland, France, Germany, Greece, Hong Kong, Hungary, Ireland, Israel, Italy, Japan, Lithuania, Malaysia, Mexico, Netherlands, New Zealand, Norway, Philippines, Poland, Portugal, Romania, Singapore, South Korea, Spain, Sweden, Switzerland, Thailand, Türkiye, UAE, UK, USA, Vietnam)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T03:13:49Z",
+   "salary": null,
+   "roles": [
+    "ux-designer"
+   ],
+   "seniority": "lead",
+   "years": [
+    3,
+    5
+   ],
+   "provinces": [],
+   "keywords": [
+    "ai",
+    "nlp",
+    "biotech",
+    "english"
+   ]
+  },
+  {
    "id": "himalayas:feed:welo-global/jobs/english-to-georgian-review-lead-for-ui-marketing-product-content",
    "company": "Welo Global",
    "title": "English to Georgian Review Lead for UI, Marketing & Product Content",
@@ -72937,18 +74223,18 @@
    ]
   },
   {
-   "id": "himalayas:feed:welo-global/jobs/english-to-kyrgyz-review-lead-for-ui-marketing-product-content",
+   "id": "jobicy:feed:158978",
    "company": "Welo Global",
    "title": "English to Kyrgyz Review Lead for UI, Marketing & Product Content",
-   "url": "https://himalayas.app/companies/welo-global/jobs/english-to-kyrgyz-review-lead-for-ui-marketing-product-content?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (248 countries incl. Argentina)",
+   "url": "https://jobicy.com/jobs/158978-english-to-kyrgyz-review-lead-for-ui-marketing-product-content",
+   "ats": "jobicy",
+   "via": "Jobicy",
+   "location": "Remote (Anywhere)",
    "location_classes": [
     "remote-global"
    ],
    "workplace": "remote",
-   "posted_at": "2026-11-19T17:32:17Z",
+   "posted_at": "2026-12-06T03:14:51Z",
    "salary": null,
    "roles": [
     "ux-designer"
@@ -73027,18 +74313,18 @@
    ]
   },
   {
-   "id": "jobicy:feed:164870",
+   "id": "himalayas:feed:welo-global/jobs/english-to-serbian-cyrillic-review-lead-for-ui-marketing-product-content",
    "company": "Welo Global",
    "title": "English to Serbian (Cyrillic) Review Lead for UI, Marketing & Product Content",
-   "url": "https://jobicy.com/jobs/164870-english-to-serbian-cyrillic-review-lead-for-ui-marketing-product-content-2",
-   "ats": "jobicy",
-   "via": "Jobicy",
-   "location": "Remote (Argentina, Australia, Austria, Belgium, Brazil, Bulgaria, Canada, China, Costa Rica, Croatia, Czechia, Denmark, Finland, France, Germany, Greece, Hong Kong, Hungary, Ireland, Israel, Italy, Japan, Lithuania, Malaysia, Mexico, Netherlands, New Zealand, Norway, Philippines, Poland, Portugal, Romania, Singapore, South Korea, Spain, Sweden, Switzerland, Thailand, Türkiye, UAE, UK, USA, Vietnam)",
+   "url": "https://himalayas.app/companies/welo-global/jobs/english-to-serbian-cyrillic-review-lead-for-ui-marketing-product-content?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (58 countries incl. Argentina)",
    "location_classes": [
     "remote-global"
    ],
    "workplace": "remote",
-   "posted_at": "2026-11-29T10:56:16Z",
+   "posted_at": "2026-11-27T04:27:15Z",
    "salary": null,
    "roles": [
     "ux-designer"
@@ -73087,18 +74373,18 @@
    ]
   },
   {
-   "id": "himalayas:feed:welo-global/jobs/english-to-uzbek-cyrillic-review-lead-for-ui-marketing-product-content",
+   "id": "jobicy:feed:159101",
    "company": "Welo Global",
    "title": "English to Uzbek (Cyrillic) Review Lead for UI, Marketing & Product Content",
-   "url": "https://himalayas.app/companies/welo-global/jobs/english-to-uzbek-cyrillic-review-lead-for-ui-marketing-product-content?utm_source=api",
-   "ats": "himalayas",
-   "via": "Himalayas",
-   "location": "Remote (57 countries incl. Argentina)",
+   "url": "https://jobicy.com/jobs/159101-english-to-uzbek-cyrillic-review-lead-for-ui-marketing-product-content",
+   "ats": "jobicy",
+   "via": "Jobicy",
+   "location": "Remote (Argentina, Australia, Austria, Belgium, Brazil, Bulgaria, Canada, China, Costa Rica, Croatia, Czechia, Denmark, Finland, France, Germany, Greece, Hong Kong, Hungary, Ireland, Israel, Italy, Japan, Lithuania, Malaysia, Mexico, Netherlands, New Zealand, Norway, Philippines, Poland, Portugal, Romania, Singapore, South Korea, Spain, Sweden, Switzerland, Thailand, Türkiye, UAE, UK, USA, Vietnam)",
    "location_classes": [
     "remote-global"
    ],
    "workplace": "remote",
-   "posted_at": "2026-11-19T17:00:48Z",
+   "posted_at": "2026-12-06T03:12:37Z",
    "salary": null,
    "roles": [
     "ux-designer"
@@ -74127,6 +75413,73 @@
    ]
   },
   {
+   "id": "himalayas:feed:rekluti/jobs/desarrollador-backend-java",
+   "company": "XKTalent Inc. - Rimutee",
+   "title": "DESARROLLADOR BACKEND JAVA",
+   "url": "https://himalayas.app/companies/rekluti/jobs/desarrollador-backend-java?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (45 countries incl. Argentina)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T19:30:19Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": null,
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "java",
+    "spring",
+    "kafka",
+    "rabbitmq",
+    "kubernetes",
+    "docker",
+    "ci-cd",
+    "agile",
+    "spanish"
+   ]
+  },
+  {
+   "id": "himalayas:feed:rekluti/jobs/desarrollador-backend-java-db2-oracle",
+   "company": "XKTalent Inc. - Rimutee",
+   "title": "DESARROLLADOR BACKEND JAVA (DB2 / ORACLE)",
+   "url": "https://himalayas.app/companies/rekluti/jobs/desarrollador-backend-java-db2-oracle?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (45 countries incl. Argentina)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T19:30:19Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": null,
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "java",
+    "sql",
+    "spring",
+    "ci-cd",
+    "agile",
+    "spanish"
+   ]
+  },
+  {
    "id": "himalayas:feed:rekluti/jobs/desarrollador-de-inteligencia-artificial-remoto",
    "company": "XKTalent Inc. - Rimutee",
    "title": "DESARROLLADOR DE INTELIGENCIA ARTIFICIAL - REMOTO",
@@ -74229,6 +75582,37 @@
     "postgresql",
     "redis",
     "cybersecurity",
+    "agile"
+   ]
+  },
+  {
+   "id": "himalayas:feed:rekluti/jobs/desarrollador-fullstack-java-angular-latam",
+   "company": "XKTalent Inc. - Rimutee",
+   "title": "Desarrollador Fullstack ( Java + Angular ) - LATAM",
+   "url": "https://himalayas.app/companies/rekluti/jobs/desarrollador-fullstack-java-angular-latam?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (Argentina, Bolivia, Colombia, Ecuador, Mexico, Peru)",
+   "location_classes": [
+    "remote-latam"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T19:30:19Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": null,
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "java",
+    "angular",
+    "spring",
+    "ci-cd",
     "agile"
    ]
   },
@@ -74377,6 +75761,37 @@
     "ai",
     "agile",
     "english"
+   ]
+  },
+  {
+   "id": "himalayas:feed:rekluti/jobs/ios-developer",
+   "company": "XKTalent Inc. - Rimutee",
+   "title": "iOS DEVELOPER",
+   "url": "https://himalayas.app/companies/rekluti/jobs/ios-developer?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (15 countries incl. Argentina)",
+   "location_classes": [
+    "remote-latam"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-05T19:30:19Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": null,
+   "years": [
+    5,
+    null
+   ],
+   "provinces": [],
+   "keywords": [
+    "swift",
+    "ios",
+    "agile",
+    "english",
+    "spanish"
    ]
   },
   {
@@ -75342,6 +76757,38 @@
    ]
   },
   {
+   "id": "himalayas:feed:zeo-consulting/jobs/forward-deployed-engineer-remote-contractor-in-latam",
+   "company": "Zeo Consulting",
+   "title": "Forward Deployed Engineer (Remote - Contractor in LATAM)",
+   "url": "https://himalayas.app/companies/zeo-consulting/jobs/forward-deployed-engineer-remote-contractor-in-latam?utm_source=api",
+   "ats": "himalayas",
+   "via": "Himalayas",
+   "location": "Remote (45 countries incl. Argentina)",
+   "location_classes": [
+    "remote-latam"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T04:03:22Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": null,
+   "years": [
+    5,
+    10
+   ],
+   "provinces": [],
+   "keywords": [
+    "ai",
+    "llm",
+    "low-code",
+    "adtech",
+    "saas",
+    "english"
+   ]
+  },
+  {
    "id": "himalayas:feed:zicasso/jobs/product-designer",
    "company": "Zicasso",
    "title": "Product Designer",
@@ -75695,6 +77142,36 @@
     "soc",
     "iam",
     "saas",
+    "agile"
+   ]
+  },
+  {
+   "id": "weworkremotely:feed:zscaler-principal-sales-engineer-federal?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "company": "Zscaler",
+   "title": "Principal Sales Engineer - Federal",
+   "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-sales-engineer-federal?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "ats": "weworkremotely",
+   "via": "We Work Remotely",
+   "location": "Remote (Anywhere in the World)",
+   "location_classes": [
+    "remote-global"
+   ],
+   "workplace": "remote",
+   "posted_at": "2026-12-06T06:02:36Z",
+   "salary": null,
+   "roles": [
+    "software-engineer"
+   ],
+   "seniority": "staff",
+   "years": null,
+   "provinces": [],
+   "keywords": [
+    "ai",
+    "llm",
+    "ai-agents",
+    "cybersecurity",
+    "iam",
+    "govtech",
     "agile"
    ]
   }
